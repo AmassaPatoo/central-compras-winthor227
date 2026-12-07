@@ -149,7 +149,7 @@ function status(s,p=100){$('status').textContent=s;$('progress').style.width=p+'
 const numIn=id=>{let v=$(id).value.trim();return v===''?0:Number(v)};
 function config(){return {cover:Number($('cover').value),margin:Number($('margin').value),age:Number($('age').value),base:$('base').value,minVal:numIn('minVal'),minCx:numIn('minCx'),giro:$('giro').value,stock:$('stock').value,pending:$('pending').value,lead:0,useLead:false,round:0,confirmed:$('confirmed').checked,date:source.date}}
 function summarize(a){return {count:a.length,need:a.reduce((n,r)=>n+(r.need??0),0),extra:a.reduce((n,r)=>n+(r.extra??0),0),cx:a.reduce((n,r)=>n+(r.cx??0),0),total:Math.round(a.reduce((n,r)=>n+(r.total??0),0)*100)/100,reject:a.filter(r=>r.errors.length).length,alerts:a.filter(isAlert).length,manual:a.reduce((n,r)=>n+(Number.isFinite(r.manual)?r.manual:0),0),edited:a.filter(r=>r.edited).length}}
-const rkey=r=>r.code+'/'+r.branch;
+const rkey=r=>`${r.code}_${r.branch}_${r.page}_${Math.round(r.y*10)}`;
 function saveEdits(){try{localStorage.setItem(editKey,JSON.stringify([...edits]))}catch(e){}}
 function loadEdits(){edits=new Map;try{let v=JSON.parse(localStorage.getItem(editKey)||'[]');if(Array.isArray(v))edits=new Map(v)}catch(e){}}
 // aplica a quantidade digitada pelo comprador por cima do cálculo (o cálculo original fica guardado em r.calc)
@@ -160,7 +160,7 @@ function setEdit(i,v){let r=rows[i];if(!r)return;v=String(v).trim();
   if(v===''||(r.calc!=null&&Number(v)===r.calc))edits.delete(rkey(r));
   else{let q=Number(v);if(!Number.isInteger(q)||q<0||q>99999){alert('Informe um número inteiro de caixas (0 ou mais).');render();return}edits.set(rkey(r),q)}
   saveEdits();recalc(true)}
-function setSource(data,raw){source=data;setEnabled();editKey='w227:'+data.name+'|'+data.date+'|'+data.supplier;loadEdits();bytes=raw;let t=performance.now();ext=extract(data.pages);base=ext.rows;timing.extract=Math.round(performance.now()-t);
+function setSource(data,raw){source=data;setEnabled();editKey='w227v2:'+data.name+'|'+data.date+'|'+data.supplier;loadEdits();bytes=raw;let t=performance.now();ext=extract(data.pages);base=ext.rows;timing.extract=Math.round(performance.now()-t);
   evidence=unitEvidence(base);
   if(evidence.verdict==='cx'||evidence.verdict==='un'){$('giro').value=evidence.verdict;$('stock').value=evidence.verdict}
   $('supplier').textContent=data.supplier;$('fileinfo').textContent=`${data.name} · ${data.pages.length} páginas · emissão ${data.date}`;$('confirmed').checked=false;
@@ -245,7 +245,7 @@ async function pdf(){await loadScript('https://cdn.jsdelivr.net/npm/pdf-lib@1.17
     // campo editável na coluna Ped CD (linha principal, acima de "CD CX >"): vermelho, fonte 11; vazio quando sugestão = 0
     let label=r.cx==null?'REVISAR':r.cx>0?`${!r.edited&&r.extra?r.need+'+'+r.extra:r.cx} CX`:'';
     let fs=11,maxW=X(40);if(label){let tw=font.widthOfTextAtSize(label,fs);if(tw>maxW-2)fs=fs*(maxW-2)/tw}
-    let name=`q_${r.code}_${r.branch}`,tf,isNew=false;try{tf=form.getTextField(name)}catch(e){tf=form.createTextField(name);isNew=true}
+    let name='q_'+rkey(r),tf,isNew=false;try{tf=form.getTextField(name)}catch(e){tf=form.createTextField(name);isNew=true}
     tf.setText(label);tf.setAlignment(PDFLib.TextAlignment.Right);
     if(isNew)tf.addToPage(p,{x:X(556+dx),y:Y(r.y+9.6),width:maxW,height:h*12.6/595.5,font,textColor:rgb(.85,0,0),backgroundColor:undefined,borderColor:undefined,borderWidth:0});
     tf.setFontSize(fs);if(label)n++}
@@ -269,7 +269,7 @@ async function importFile(f){status('Verificando arquivo...',5);let raw=new Uint
     for(let t of c.items){if(!t.str||!t.transform)continue;let x=t.transform[4]*sx,y=(v.height-t.transform[5]-t.height*.82)*sy,width=t.width*sx;
       for(let m of t.str.matchAll(/\S+/g)){let l=x+width*m.index/t.str.length,r=l+width*m[0].length/t.str.length;w.push([l,y,r,y+t.height*sy,m[0]])}}
     // anotações FreeText (ex.: quantidades digitadas pelo comprador) entram marcadas com 'A' — só referência
-    for(let a of await p.getAnnotations()){if(a.subtype==='Widget'&&/^q_/.test(a.fieldName||'')){fields.set(a.fieldName.slice(2).replace(/_(\d+)$/,'/$1'),String(a.fieldValue??''));continue}
+    for(let a of await p.getAnnotations()){if(a.subtype==='Widget'&&/^q_/.test(a.fieldName||'')){fields.set(a.fieldName.slice(2),String(a.fieldValue??''));continue}
       if(a.subtype!=='FreeText')continue;let txt=(a.contentsObj?.str||'').trim();if(!txt)continue;let [x0,y0,x1,y1]=a.rect,ls=txt.split(/\r?\n/).filter(Boolean),lh=(y1-y0)/ls.length;
       ls.forEach((ln,k)=>{for(let m of ln.trim().split(/\s+/))w.push([x0*sx,(v.height-y1+k*lh)*sy,x1*sx,(v.height-y1+(k+1)*lh)*sy,m,'A'])})}
     pages.push(w);if(i%10===0||i===d.numPages)status(`Lendo página ${i}/${d.numPages}`,i/d.numPages*100)}
