@@ -1,6 +1,6 @@
 <!doctype html><html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Central de Compras | WinThor 227</title><style>
 :root{--ink:#14263b;--muted:#64748b;--line:#e0e7ef;--bg:#f3f6fa;--blue:#1459b4;--navy:#10253d;--red:#a32830}*{box-sizing:border-box}body{margin:0;font:14px system-ui,Segoe UI,sans-serif;color:var(--ink);background:var(--bg)}header{background:var(--navy);color:white;padding:23px 4%;display:flex;justify-content:space-between;align-items:center;gap:15px}header h1{font-size:23px;margin:0 0 5px;letter-spacing:-.6px}header small{color:#b7c9dc}.tag{border:1px solid #607389;border-radius:6px;padding:7px 11px;font-size:11px;letter-spacing:1px}main{max-width:1550px;margin:auto;padding:25px 3% 50px}.card{background:white;border:1px solid var(--line);border-radius:11px;padding:18px;margin-bottom:16px}.head{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}h2{font-size:16px;margin:0 0 10px}h3{margin:0;font-size:14px}p{line-height:1.55;margin:6px 0;color:var(--muted)}button,.filebtn{cursor:pointer;border:1px solid #cbd5e1;background:white;color:var(--ink);padding:10px 14px;border-radius:7px;font-weight:650;font-size:13px;display:inline-flex;align-items:center;gap:7px}button:hover,.filebtn:hover{background:#eef4fa}.primary{background:var(--blue);color:white;border-color:var(--blue)}.primary:hover{background:#104b98}button:disabled{opacity:.45;cursor:not-allowed}.toolbar{display:flex;gap:8px;flex-wrap:wrap;align-items:center}.grid{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:12px}.metrics{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:12px;margin-bottom:16px}.metric{background:white;border:1px solid var(--line);border-radius:10px;padding:17px}.metric span{font-size:12px;color:var(--muted)}.metric strong{display:block;font-size:25px;margin:7px 0;letter-spacing:-.7px;font-variant-numeric:tabular-nums}.metric small{color:var(--muted)}label{display:block;font-size:12px;color:var(--muted);font-weight:650;margin-bottom:6px}input,select{width:100%;min-width:0;font:inherit;color:var(--ink);background:#fff;border:1px solid #cbd5e1;border-radius:7px;padding:10px}input[type=checkbox]{width:auto;accent-color:var(--blue)}.warning{background:#fff4f3;border:1px solid #edc3c0;color:#9b2626;border-radius:9px;padding:13px 16px;margin-bottom:16px;line-height:1.5}.note{background:#f0f5fc;padding:12px 14px;border-radius:7px;color:#385475;line-height:1.5;margin-top:14px}.tabs{display:flex;gap:6px;flex-wrap:wrap;margin:12px 0}.tabs button.active{background:var(--navy);color:white;border-color:var(--navy)}.scroll{overflow:auto;max-height:540px;border:1px solid var(--line);border-radius:7px}table{border-collapse:collapse;width:100%;white-space:nowrap;font-size:12px}th,td{padding:10px;text-align:left;border-bottom:1px solid #e7edf3}th{position:sticky;top:0;background:#eaf0f7;z-index:1;font-size:11px;color:#475569}td.num,th.num{text-align:right;font-variant-numeric:tabular-nums}tbody tr:hover{background:#f4f8ff}.pill{font-size:11px;padding:3px 6px;border-radius:4px;background:#edf2f7;display:inline-block;margin:2px;color:#45576c}.bad{background:#fde7e6;color:#9f242c}.good{color:#11684a;font-weight:700}.muted{color:var(--muted)}.pager{display:flex;align-items:center;justify-content:space-between;gap:8px;margin-top:12px}.filters{display:grid;grid-template-columns:2fr 1fr 1fr;gap:10px;margin:12px 0}.bar{height:5px;background:#dbe7f5;border-radius:5px;overflow:hidden;margin-top:8px}.bar i{display:block;background:var(--blue);height:100%;transition:width .2s}#status{font-size:12px;color:var(--muted)}.foot{font-size:12px;color:var(--muted);line-height:1.6}details{margin:10px 0}summary{cursor:pointer;font-weight:650}.nowrap{white-space:nowrap}@media(max-width:1000px){.grid{grid-template-columns:repeat(3,1fr)}.metrics{grid-template-columns:repeat(3,1fr)}}@media(max-width:600px){header h1{font-size:19px}.grid,.metrics{grid-template-columns:repeat(2,1fr)}.filters{grid-template-columns:1fr}.metric strong{font-size:20px}main{padding:14px}.card{padding:12px}}.qty{width:74px;padding:5px 6px;text-align:right;font-weight:700;border:1px solid #cbd5e1;border-radius:6px}.qty.edited{border-color:#d97706;background:#fff7e6;color:#9a4b00}.qty:focus{outline:2px solid #2563eb}.warning.soft{background:#fff8ec;border-color:#f0d6a8;color:#8a5a12}.warning.ok{background:#eef8f2;border-color:#bfe3cc;color:#17633f}.chips{margin:0 0 10px;line-height:1.9}tr.redrow{background:#fff6f5}tfoot td{position:sticky;bottom:0;background:#eaf0f7;font-weight:650;border-top:2px solid #cbd5e1}#evidence{margin-top:12px}
-</style></head><body><header><div><h1>Central de Compras</h1><small>WinThor • Rotina 227 / Motor analítico V4</small></div><div class="tag">COMPRAS & ESTOQUE</div></header><main>
+</style></head><body><header><div><h1>Central de Compras</h1><small>WinThor • Rotina 227 / Motor analítico V4.2</small></div><div class="tag">COMPRAS & ESTOQUE</div></header><main>
 <section class="card"><div class="head"><div><h2 id="supplier">Nenhum relatório carregado</h2><p id="fileinfo">Importe o PDF da Rotina 227 (Ficha Técnica por Fornecedor) para começar.</p></div><div class="toolbar"><label class="filebtn primary" style="margin:0">Importar PDF<input id="file" type="file" accept="application/pdf,.pdf" hidden style="display:none"></label></div></div><div class="bar"><i id="progress" style="width:0%"></i></div><p id="status" role="status"></p></section>
 <div id="blocked" class="warning" hidden></div>
 <section class="card"><div class="head"><h2>Parâmetros de reposição</h2><button id="recalc" class="primary">Recalcular pedido</button></div><div class="grid">
@@ -35,15 +35,19 @@ function calib(words){let d=[];for(let t of words){let r=HEADER_REF[t[4]];if(r!=
 function val(w,[l,r],dx){let a=w.filter(t=>t[2]>=l+dx&&t[2]<=r+dx&&num(t[4])!==null);return a.length===1?num(a[0][4]):a.length>1?NaN:null}
 // Anotação do comprador: FreeText do PDF (marcada 'A' na importação) ou texto sobreposto com altura >12pt
 const isNote=t=>t[5]==='A'||(t[3]-t[1]>TALL&&t[0]>45);
-function extract(pages){let rows=[],orphans=[],current=null,dxs=[],noHeader=[],dx=0;
-  for(let i=0;i<pages.length;i++){let words=pages[i].filter(t=>!isNote(t)),tall=pages[i].filter(isNote);
+// palavras idênticas na mesma posição (±0,8 pt) = texto impresso em dobro: mantém uma só
+function dedupe(ws){let seen=new Map,out=[];for(let t of ws){let k=t[4]+'|'+(t[5]||'')+'|'+Math.round(t[1]/2),list=seen.get(k);
+    if(list&&list.some(u=>Math.abs(u[0]-t[0])<0.8&&Math.abs(u[1]-t[1])<0.8&&Math.abs(u[2]-t[2])<1.2))continue;if(!list)seen.set(k,list=[]);list.push(t);out.push(t)}return out}
+function extract(pages){let rows=[],orphans=[],current=null,dxs=[],noHeader=[],dx=0,dupWords=0;
+  for(let i=0;i<pages.length;i++){let pw=dedupe(pages[i]);dupWords+=pages[i].length-pw.length;let words=pw.filter(t=>!isNote(t)),tall=pw.filter(isNote);
     let c=calib(words);if(c==null&&!words.some(t=>t[4]==='Pendente'))continue;if(c==null)noHeader.push(i+1);else dx=c;dxs.push(dx);
     let anchors=words.filter(t=>t[1]>140&&((t[0]>26+dx&&t[0]<42+dx&&/^\d{2,8}$/.test(t[4]))||t[4]==='Pendente')).sort((a,b)=>a[1]-b[1]);
     for(let a of anchors){let w=words.filter(t=>Math.abs(t[1]-a[1])<2.5);
       if(a[4]==='Pendente'){if(!current){orphans.push(i+1);continue}
         let o={};for(let k in SEC)o[k]=val(w,SEC[k],dx);
         Object.assign(current,o,{ean:w.find(t=>/^\d{8,14}$/.test(t[4])&&t[0]<90+dx)?.[4]||'',secondaryPage:i+1});rows.push(current);current=null}
-      else{if(current){current.unpaired=true;rows.push(current);current=null}
+      else{if(current&&current.page===i+1&&current.code===a[4]&&Math.abs(current.y-a[1])<2.5)continue;
+        if(current){current.unpaired=true;rows.push(current);current=null}
         let desc=w.filter(t=>t[0]>a[2]+1&&t[0]<237+dx).sort((p,q)=>p[0]-q[0]).map(t=>t[4]).join(' ');
         current={page:i+1,y:a[1],dx,code:a[4],desc,date:w.find(t=>t[0]>284+dx&&t[0]<330+dx&&/^\d{2}\/\d{2}\/\d{4}$/.test(t[4]))?.[4]||''};
         for(let k in MAIN)current[k]=val(w,MAIN[k],dx);
@@ -53,7 +57,7 @@ function extract(pages){let rows=[],orphans=[],current=null,dxs=[],noHeader=[],d
         current.manual=q.length===1?num(q[0][4]):q.length>1?NaN:null;current.manualPrice=pv.length===1?num(pv[0][4]):null;
         current.notes=near.filter(t=>!q.includes(t)&&!pv.includes(t)).map(t=>t[4]).join(' ')}}}
   if(current){current.unpaired=true;rows.push(current)}
-  return {rows,orphans,noHeader,dxMax:Math.max(0,...dxs.map(Math.abs))}}
+  return {rows,orphans,noHeader,dupWords,dxMax:Math.max(0,...dxs.map(Math.abs))}}
 function dateNum(s){let a=s?.split('/').map(Number);return a?.length===3&&a.every(Number.isFinite)?Date.UTC(a[2],a[1]-1,a[0]):NaN}
 const c100=v=>Math.round(v*100); // centésimos inteiros (aritmética exata)
 const median=a=>{if(!a.length)return null;let s=[...a].sort((x,y)=>x-y),m=s.length>>1;return s.length%2?s[m]:(s[m-1]+s[m])/2};
@@ -240,12 +244,15 @@ async function pdf(){await loadScript('https://cdn.jsdelivr.net/npm/pdf-lib@1.17
   let d=await PDFLib.PDFDocument.load(bytes),font=await d.embedFont(PDFLib.StandardFonts.HelveticaBold),s=summarize(rows),n=0;
   if(source.hasSummary)d.removePage(d.getPageCount()-1); // PDF já analisado: troca a página de resumo antiga
   let pages=d.getPages().slice(0,d.getPageCount()),form=d.getForm(); // getPages() fica desatualizado após removePage
+  let existing=new Map(form.getFields().map(f=>[f.getName(),f])),used=new Set,made=0;
   for(let r of rows){let p=pages[r.page-1];if(!p)continue;let w=p.getWidth(),h=p.getHeight(),X=v=>w*v/842,Y=v=>h*(1-v/595.5);
     let dx=r.dx||0;
     // campo editável na coluna Ped CD (linha principal, acima de "CD CX >"): vermelho, fonte 11; vazio quando sugestão = 0
     let label=r.cx==null?'REVISAR':r.cx>0?`${!r.edited&&r.extra?r.need+'+'+r.extra:r.cx} CX`:'';
     let fs=11,maxW=X(40);if(label){let tw=font.widthOfTextAtSize(label,fs);if(tw>maxW-2)fs=fs*(maxW-2)/tw}
-    let name='q_'+rkey(r),tf,isNew=false;try{tf=form.getTextField(name)}catch(e){tf=form.createTextField(name);isNew=true}
+    // campos agrupados por página (q.p12.xxx): o pdf-lib só compara nomes dentro do grupo, o que mantém a geração rápida com milhares de linhas
+    let base0=`q.p${r.page}.${rkey(r)}`,name=base0,k=1;while(used.has(name))name=base0+'_'+(++k);used.add(name);
+    let tf=existing.get(name),isNew=false;if(!(tf instanceof PDFLib.PDFTextField)){tf=form.createTextField(name);isNew=true}made++;
     tf.setText(label);tf.setAlignment(PDFLib.TextAlignment.Right);
     if(isNew)tf.addToPage(p,{x:X(556+dx),y:Y(r.y+9.6),width:maxW,height:h*12.6/595.5,font,textColor:rgb(.85,0,0),backgroundColor:undefined,borderColor:undefined,borderWidth:0});
     tf.setFontSize(fs);if(label)n++}
@@ -260,7 +267,7 @@ async function pdf(){await loadScript('https://cdn.jsdelivr.net/npm/pdf-lib@1.17
   let y=505-lines.length*22-14;p.drawText('Total por filial',{x:40,y,font,size:12,color:rgb(.06,.16,.28)});y-=18;
   for(let g of grouped(rows,'branch')){p.drawText(pdfSafe(`${g.desc}`),{x:40,y,font,size:9.5});p.drawText(pdfSafe(`${fmt(g.cx)} cx`),{x:240,y,font,size:9.5});p.drawText(pdfSafe(cash(g.total)),{x:320,y,font,size:9.5});p.drawText(pdfSafe(`${g.alerts} alertas | ${g.reject} revisar`),{x:440,y,font,size:9.5});y-=14}
   let out=await d.save();
-  let chk=await PDFLib.PDFDocument.load(out);if(chk.getPageCount()!==pages.length+1)throw Error(`Validação do PDF falhou: ${chk.getPageCount()} páginas, esperado ${pages.length+1}.`);let nf=chk.getForm().getFields().length;if(nf<rows.length)throw Error(`Validação do PDF falhou: ${nf} campos editáveis para ${rows.length} registros.`);
+  let chk=await PDFLib.PDFDocument.load(out);if(chk.getPageCount()!==pages.length+1)throw Error(`Validação do PDF falhou: ${chk.getPageCount()} páginas, esperado ${pages.length+1}.`);let nf=new Set(chk.getForm().getFields().map(f=>f.getName()).filter(n=>n.startsWith('q.p'))).size;if(nf<made)throw Error(`Validação do PDF falhou: ${nf} campos editáveis para ${made} registros.`);
   dl(out,'Pedido_Analisado_227.pdf','application/pdf');status(`PDF anotado gerado e validado: ${pages.length} páginas + resumo · ${n} quantidades preenchidas · ${rows.length} campos editáveis na coluna Ped CD (sugestão 0 fica em branco). Edite no PDF, salve e importe aqui para atualizar os totais.`)}
 async function importFile(f){status('Verificando arquivo...',5);let raw=new Uint8Array(await f.arrayBuffer());
   await loadScript('https://cdn.jsdelivr.net/npm/pdfjs-dist@3.11.174/build/pdf.min.js');pdfjsLib.GlobalWorkerOptions.workerSrc='https://cdn.jsdelivr.net/npm/pdfjs-dist@3.11.174/build/pdf.worker.min.js';
@@ -269,7 +276,7 @@ async function importFile(f){status('Verificando arquivo...',5);let raw=new Uint
     for(let t of c.items){if(!t.str||!t.transform)continue;let x=t.transform[4]*sx,y=(v.height-t.transform[5]-t.height*.82)*sy,width=t.width*sx;
       for(let m of t.str.matchAll(/\S+/g)){let l=x+width*m.index/t.str.length,r=l+width*m[0].length/t.str.length;w.push([l,y,r,y+t.height*sy,m[0]])}}
     // anotações FreeText (ex.: quantidades digitadas pelo comprador) entram marcadas com 'A' — só referência
-    for(let a of await p.getAnnotations()){if(a.subtype==='Widget'&&/^q_/.test(a.fieldName||'')){fields.set(a.fieldName.slice(2),String(a.fieldValue??''));continue}
+    for(let a of await p.getAnnotations()){let fm=a.subtype==='Widget'&&/^(?:q\.p\d+\.|q_)(.+)$/.exec(a.fieldName||'');if(fm){fields.set(fm[1],String(a.fieldValue??''));continue}
       if(a.subtype!=='FreeText')continue;let txt=(a.contentsObj?.str||'').trim();if(!txt)continue;let [x0,y0,x1,y1]=a.rect,ls=txt.split(/\r?\n/).filter(Boolean),lh=(y1-y0)/ls.length;
       ls.forEach((ln,k)=>{for(let m of ln.trim().split(/\s+/))w.push([x0*sx,(v.height-y1+k*lh)*sy,x1*sx,(v.height-y1+(k+1)*lh)*sy,m,'A'])})}
     pages.push(w);if(i%10===0||i===d.numPages)status(`Lendo página ${i}/${d.numPages}`,i/d.numPages*100)}
@@ -287,7 +294,7 @@ async function importFile(f){status('Verificando arquivo...',5);let raw=new Uint
       if(v==='')q=0;else{let m=v.match(/^(\d+)(?:\s*\+\s*(\d+))?\s*(?:cx|caixas?)?$/i);if(!m)continue;q=Number(m[1])+Number(m[2]||0)}
       if(r.calc!=null&&q===r.calc)edits.delete(rkey(r));else{edits.set(rkey(r),q);fromPdf++}}
     saveEdits();recalc(true)}
-  let bad=rows.filter(r=>r.errors.length).length;status(`Importado em ${Math.round(performance.now()-t)} ms: ${e.rows.length} registros,${fields.size?` ${fromPdf} quantidades editadas lidas do PDF,`:''} ${bad} para revisar, ${e.orphans.length} órfãos, ${e.noHeader.length} páginas sem cabeçalho (deslocamento máx. ${e.dxMax.toFixed(1)} pt). Confira campos e contagens antes de usar.`)}
+  let bad=rows.filter(r=>r.errors.length).length;status(`Importado em ${Math.round(performance.now()-t)} ms: ${e.rows.length} registros,${fields.size?` ${fromPdf} quantidades editadas lidas do PDF,`:''} ${bad} para revisar, ${e.orphans.length} órfãos, ${e.noHeader.length} páginas sem cabeçalho${e.dupWords?`, ${e.dupWords} palavras impressas em dobro ignoradas`:''} (deslocamento máx. ${e.dxMax.toFixed(1)} pt). Confira campos e contagens antes de usar.`)}
 $('recalc').onclick=()=>recalc();
 let focusNext=null;
 $('table').addEventListener('change',e=>{let t=e.target;if(t.classList?.contains('qty')&&t.isConnected&&t.value!==t.defaultValue)setEdit(Number(t.dataset.i),t.value)});
