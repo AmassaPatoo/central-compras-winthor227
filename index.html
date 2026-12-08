@@ -1,24 +1,161 @@
-<!doctype html><html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Central de Compras | WinThor 227</title><style>
-:root{--ink:#14263b;--muted:#64748b;--line:#e0e7ef;--bg:#f3f6fa;--blue:#1459b4;--navy:#10253d;--red:#a32830}*{box-sizing:border-box}body{margin:0;font:14px system-ui,Segoe UI,sans-serif;color:var(--ink);background:var(--bg)}header{background:var(--navy);color:white;padding:23px 4%;display:flex;justify-content:space-between;align-items:center;gap:15px}header h1{font-size:23px;margin:0 0 5px;letter-spacing:-.6px}header small{color:#b7c9dc}.tag{border:1px solid #607389;border-radius:6px;padding:7px 11px;font-size:11px;letter-spacing:1px}main{max-width:1550px;margin:auto;padding:25px 3% 50px}.card{background:white;border:1px solid var(--line);border-radius:11px;padding:18px;margin-bottom:16px}.head{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}h2{font-size:16px;margin:0 0 10px}h3{margin:0;font-size:14px}p{line-height:1.55;margin:6px 0;color:var(--muted)}button,.filebtn{cursor:pointer;border:1px solid #cbd5e1;background:white;color:var(--ink);padding:10px 14px;border-radius:7px;font-weight:650;font-size:13px;display:inline-flex;align-items:center;gap:7px}button:hover,.filebtn:hover{background:#eef4fa}.primary{background:var(--blue);color:white;border-color:var(--blue)}.primary:hover{background:#104b98}button:disabled{opacity:.45;cursor:not-allowed}.toolbar{display:flex;gap:8px;flex-wrap:wrap;align-items:center}.grid{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:12px}.metrics{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:12px;margin-bottom:16px}.metric{background:white;border:1px solid var(--line);border-radius:10px;padding:17px}.metric span{font-size:12px;color:var(--muted)}.metric strong{display:block;font-size:25px;margin:7px 0;letter-spacing:-.7px;font-variant-numeric:tabular-nums}.metric small{color:var(--muted)}label{display:block;font-size:12px;color:var(--muted);font-weight:650;margin-bottom:6px}input,select{width:100%;min-width:0;font:inherit;color:var(--ink);background:#fff;border:1px solid #cbd5e1;border-radius:7px;padding:10px}input[type=checkbox]{width:auto;accent-color:var(--blue)}.warning{background:#fff4f3;border:1px solid #edc3c0;color:#9b2626;border-radius:9px;padding:13px 16px;margin-bottom:16px;line-height:1.5}.note{background:#f0f5fc;padding:12px 14px;border-radius:7px;color:#385475;line-height:1.5;margin-top:14px}.tabs{display:flex;gap:6px;flex-wrap:wrap;margin:12px 0}.tabs button.active{background:var(--navy);color:white;border-color:var(--navy)}.scroll{overflow:auto;max-height:540px;border:1px solid var(--line);border-radius:7px}table{border-collapse:collapse;width:100%;white-space:nowrap;font-size:12px}th,td{padding:10px;text-align:left;border-bottom:1px solid #e7edf3}th{position:sticky;top:0;background:#eaf0f7;z-index:1;font-size:11px;color:#475569}td.num,th.num{text-align:right;font-variant-numeric:tabular-nums}tbody tr:hover{background:#f4f8ff}.pill{font-size:11px;padding:3px 6px;border-radius:4px;background:#edf2f7;display:inline-block;margin:2px;color:#45576c}.bad{background:#fde7e6;color:#9f242c}.good{color:#11684a;font-weight:700}.muted{color:var(--muted)}.pager{display:flex;align-items:center;justify-content:space-between;gap:8px;margin-top:12px}.filters{display:grid;grid-template-columns:2fr 1fr 1fr;gap:10px;margin:12px 0}.bar{height:5px;background:#dbe7f5;border-radius:5px;overflow:hidden;margin-top:8px}.bar i{display:block;background:var(--blue);height:100%;transition:width .2s}#status{font-size:12px;color:var(--muted)}.foot{font-size:12px;color:var(--muted);line-height:1.6}details{margin:10px 0}summary{cursor:pointer;font-weight:650}.nowrap{white-space:nowrap}@media(max-width:1000px){.grid{grid-template-columns:repeat(3,1fr)}.metrics{grid-template-columns:repeat(3,1fr)}}@media(max-width:600px){header h1{font-size:19px}.grid,.metrics{grid-template-columns:repeat(2,1fr)}.filters{grid-template-columns:1fr}.metric strong{font-size:20px}main{padding:14px}.card{padding:12px}}.qty{width:74px;padding:5px 6px;text-align:right;font-weight:700;border:1px solid #cbd5e1;border-radius:6px}.qty.edited{border-color:#d97706;background:#fff7e6;color:#9a4b00}.qty:focus{outline:2px solid #2563eb}.warning.soft{background:#fff8ec;border-color:#f0d6a8;color:#8a5a12}.warning.ok{background:#eef8f2;border-color:#bfe3cc;color:#17633f}.chips{margin:0 0 10px;line-height:1.9}tr.redrow{background:#fff6f5}tfoot td{position:sticky;bottom:0;background:#eaf0f7;font-weight:650;border-top:2px solid #cbd5e1}#evidence{margin-top:12px}
-</style></head><body><header><div><h1>Central de Compras</h1><small>WinThor • Rotina 227 / Motor analítico V4.5</small></div><div class="tag">COMPRAS & ESTOQUE</div></header><main>
-<section class="card"><div class="head"><div><h2 id="supplier">Nenhum relatório carregado</h2><p id="fileinfo">Importe o PDF da Rotina 227 (Ficha Técnica por Fornecedor) para começar.</p></div><div class="toolbar"><label class="filebtn primary" style="margin:0">Importar PDF<input id="file" type="file" accept="application/pdf,.pdf" hidden style="display:none"></label></div></div><div class="bar"><i id="progress" style="width:0%"></i></div><p id="status" role="status"></p></section>
-<div id="blocked" class="warning" hidden></div>
-<section class="card"><div class="head"><h2>Parâmetros de reposição</h2><button id="recalc" class="primary">Recalcular pedido</button></div><div class="grid">
-<div><label for="cover">Cobertura (dias)</label><input id="cover" type="number" min="1" max="365" value="45"></div>
-<div><label for="margin">Mg-Atual mínima (%)</label><input id="margin" type="number" value="15" step="0.1"></div>
-<div><label for="age">Custo defasado após (dias)</label><input id="age" type="number" min="0" value="90"></div>
-<div><label for="base">Base da demanda</label><select id="base"><option value="mes">Mês do relatório (padrão)</option><option value="ant">Média Ant1–Ant3</option><option value="max">Maior entre Mês e média</option><option value="rup">Corrigida (sem meses em ruptura)</option></select></div>
-<div><label for="minVal">Pedido mínimo (R$)</label><input id="minVal" type="number" min="0" step="0.01" placeholder="não informado"></div>
-<div><label for="minCx">Pedido mínimo (caixas)</label><input id="minCx" type="number" min="0" step="1" placeholder="não informado"></div>
-<div><label for="giro">Unidade do giro mensal</label><select id="giro"><option value="cx">Caixas</option><option value="un">Unidades</option></select></div>
-<div><label for="stock">Unidade do estoque</label><select id="stock"><option value="cx">Caixas</option><option value="un">Unidades</option></select></div>
-<div><label for="pending">Unidade do pendente</label><select id="pending"><option value="un">Unidades</option><option value="cx">Caixas</option></select></div>
-<div><label for="rmode">Arredondar pedido</label><select id="rmode"><option value="cx">Caixa fechada (padrão)</option><option value="un">Unidade exata</option><option value="u10">Múltiplo de 10 unidades</option></select></div>
-<div><label for="show">Exibir pedido em</label><select id="show"><option value="cx">Caixas (CX)</option><option value="un">Unidades (UN)</option><option value="cxun">Caixas e unidades (CX / UN)</option></select></div>
-</div><div class="note" id="evidence" hidden></div><div class="note"><label style="color:inherit;margin:0"><input id="confirmed" type="checkbox"> Confirmei as unidades no WinThor para este relatório.</label> A quantidade da coluna Pedido CX pode ser editada (Enter ou setas passam para a próxima linha; apague para voltar ao cálculo); edições ficam salvas neste navegador para o mesmo relatório e vão para o Excel e o PDF. No PDF anotado, a quantidade (vermelho, fonte 11, na coluna Ped CD) é um campo editável: altere no Chrome/Edge/Acrobat, salve e importe o PDF aqui para atualizar os totais; itens sem pedido ficam com o campo em branco; sugestão zero ou negativa fica sem marcação, e nenhuma linha ou célula é pintada. O cálculo usa aritmética exata em centésimos e arredonda para caixa fechada acima.</div></section>
-<div class="metrics" id="metrics"></div>
-<section class="card"><div class="head"><div><h2>Pedido analítico</h2><p id="scope"></p><p id="sens" class="muted"></p></div><div class="toolbar"><button id="clearEdits" hidden>Descartar edições</button><button id="excel">Exportar Excel</button><button id="csv">CSV</button><button id="pdf" class="primary">PDF anotado</button></div></div><div class="tabs" id="tabs"><button data-tab="detail" class="active">Por produto / filial</button><button data-tab="sku">Consolidado SKU</button><button data-tab="branch">Por filial</button><button data-tab="alerts">Alertas</button><button data-tab="manual">Anotações do comprador</button><button data-tab="reject">Revisar dados</button></div><div class="filters"><input id="search" placeholder="Buscar código, EAN ou descrição"><select id="branch"><option value="">Todas as filiais</option></select><select id="filter"><option value="all">Todos os registros</option></select></div><div id="flagcounts" class="chips"></div><div class="scroll"><table id="table"><thead></thead><tbody></tbody><tfoot></tfoot></table></div><div class="pager"><span id="paging" class="muted"></span><div class="toolbar"><button id="prev">Anterior</button><button id="next">Próxima</button></div></div></section>
-<section class="card foot"><h2>Critérios de auditoria</h2>Extração por coordenadas com colunas calibradas pelo cabeçalho de cada página (tolerante a deslocamentos de exportação). Giro mensal explícito (Mês) por padrão; a base pode ser trocada para média Ant1–Ant3, o maior dos dois ou a corrigida (média só dos meses sem ruptura, nunca abaixo do Mês), e a sensibilidade das quatro é exibida. Qualquer fração de caixa vira caixa cheia. Estoque Disp, pendência explícita (nunca a Sugestão ERP negativa) e custo Unidade &gt; validado contra Valor ÷ Emb. Pedido em caixas inteiras, arredondado para cima, em aritmética exata. Possível ruptura: mês anterior zerado ou queda superior a 50% frente à média dos outros dois; três meses zerados aparecem como “Sem venda 3 meses”; zeros só nos meses mais antigos com venda depois aparecem como “Possível item novo”. Excesso de estoque: Disp + pendente acima de 3× a cobertura. SKU nunca recebido na filial (sem data, custo 0, sem estoque e sem venda) entra com necessidade 0, sem bloquear o total. Custo defasado pela data de emissão. Mg-Atual é markup sobre o custo; margem bruta sobre a venda é exibida separadamente. Pedido mínimo é completado caixa a caixa nos SKUs Curva A (depois B e C) sem margem crítica, sempre na filial de menor cobertura projetada, com teto de 2× a cobertura. Anotações feitas à mão no PDF (quantidades, preços, notas) são lidas apenas como referência e nunca entram no cálculo. Registros com campos ausentes, ambíguos, custo inválido ou duplicidade não entram no total. O sistema não implanta pedidos no ERP.<details><summary>Privacidade e funcionamento</summary><p>Os dados e cálculos ficam no navegador; nenhum relatório vem incorporado. A leitura do PDF e a exportação XLSX/PDF usam bibliotecas externas carregadas sob demanda (conexão à internet necessária). Depois de importado, o recálculo e o CSV funcionam offline. O extrator é calibrado para o layout 227 “Ficha Técnica por Fornecedor”; outros layouts precisam de validação.</p></details></section></main>
+<!doctype html>
+<html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Central de Compras · WinThor 227</title>
+<style>
+:root{--bg:#f2f4f8;--panel:#fff;--ink:#0f1b2d;--soft:#5d6b82;--faint:#8a96a8;--line:#e3e8ef;--line2:#d4dbe6;--brand:#1f5eff;--brand2:#e8efff;--ok:#127a52;--okbg:#e6f6ee;--warn:#9a5b06;--warnbg:#fff5e3;--bad:#b4232f;--badbg:#fdeceE;--navy:#0d1830;--r:12px;--shadow:0 1px 2px #0f1b2d0a,0 6px 24px #0f1b2d08}
+.dark{--bg:#0b1220;--panel:#121b2c;--ink:#e6ecf6;--soft:#9fb0c8;--faint:#73839b;--line:#22304a;--line2:#2c3c58;--brand:#6f9bff;--brand2:#1a2a4a;--ok:#4fd09a;--okbg:#10301f;--warn:#f0c375;--warnbg:#33270f;--bad:#ff8a95;--badbg:#3a1820;--shadow:none}
+*{box-sizing:border-box}html,body{margin:0}body{background:var(--bg);color:var(--ink);font:13px/1.45 Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;-webkit-font-smoothing:antialiased}
+button,input,select{font:inherit;color:inherit}[hidden]{display:none!important}
+svg.i{width:16px;height:16px;stroke:currentColor;fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round;flex:none}
+/* topo */
+.top{position:sticky;top:0;z-index:30;height:56px;display:flex;align-items:center;gap:14px;padding:0 20px;background:var(--navy);color:#dbe5f7}
+.logo{width:30px;height:30px;border-radius:8px;display:grid;place-items:center;background:linear-gradient(140deg,#4c86ff,#1f5eff);color:#fff}
+.brand b{display:block;font-size:14px;color:#fff;letter-spacing:-.2px}.brand small{font-size:10.5px;color:#8ea3c4}
+.crumb{display:flex;align-items:center;gap:8px;min-width:0;padding-left:14px;margin-left:4px;border-left:1px solid #ffffff1c;font-size:12px;color:#9fb2d2}
+.crumb b{color:#fff;font-weight:650;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:44vw}
+.top .sp{flex:1}.chip{display:inline-flex;align-items:center;gap:6px;font-size:11px;padding:4px 9px;border-radius:999px;background:#ffffff12;color:#cfdbf0;white-space:nowrap}
+.chip .dot{width:7px;height:7px;border-radius:50%;background:#7c8ca6}.chip .dot.on{background:#41d39b}
+.tbtn{height:34px;padding:0 12px;border-radius:9px;border:1px solid #ffffff22;background:#ffffff10;color:#fff;display:inline-flex;align-items:center;gap:7px;cursor:pointer;font-weight:600;font-size:12px}
+.tbtn:hover{background:#ffffff1f}.tbtn.primary{background:#1f5eff;border-color:#1f5eff}.tbtn.primary:hover{background:#3a72ff}.tbtn.icon{width:34px;padding:0;justify-content:center}
+/* layout */
+.shell{display:grid;grid-template-columns:292px minmax(0,1fr);gap:18px;padding:18px 20px 90px;max-width:1880px;margin:0 auto}
+.side{position:sticky;top:74px;align-self:start;max-height:calc(100vh - 92px);overflow:auto;scrollbar-width:thin}
+.panel{background:var(--panel);border:1px solid var(--line);border-radius:var(--r);box-shadow:var(--shadow)}
+.side .panel{padding:16px}.ph{display:flex;align-items:center;justify-content:space-between;gap:8px;margin-bottom:12px}
+.ph h3{margin:0;font-size:13px;letter-spacing:-.1px}.ph small{color:var(--faint);font-size:11px}
+.grp{margin:14px 0 6px;font-size:10px;letter-spacing:1.2px;text-transform:uppercase;color:var(--faint);font-weight:700}
+.side label{display:block;font-size:11px;font-weight:600;color:var(--soft);margin:9px 0 4px}
+.side input:not([type=checkbox]),.side select,.filters input,.filters select{width:100%;height:34px;padding:0 10px;border:1px solid var(--line2);border-radius:8px;background:var(--panel);font-size:12.5px}
+.dark select,.dark input{color-scheme:dark}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:0 10px}
+.btn{height:34px;padding:0 12px;border:1px solid var(--line2);border-radius:8px;background:var(--panel);display:inline-flex;align-items:center;justify-content:center;gap:7px;cursor:pointer;font-weight:600;font-size:12px;white-space:nowrap}
+.btn:hover:not(:disabled){border-color:var(--brand);color:var(--brand)}.btn:disabled{opacity:.45;cursor:not-allowed}
+.btn.primary{background:var(--brand);border-color:var(--brand);color:#fff}.btn.primary:hover:not(:disabled){filter:brightness(1.08);color:#fff}
+.btn.wide{width:100%;margin-top:14px}
+.confirm{display:flex;gap:8px;align-items:flex-start;margin-top:14px;padding:10px;border-radius:9px;background:var(--bg);font-size:11.5px;font-weight:600}
+.confirm input{margin-top:2px;accent-color:var(--brand)}
+.note{margin-top:10px;padding:10px;border-radius:9px;background:var(--brand2);font-size:11px;line-height:1.55;color:var(--ink)}
+.sidehelp{margin-top:12px;font-size:11px;color:var(--soft);line-height:1.6}.sidehelp summary{cursor:pointer;font-weight:650;color:var(--ink)}
+/* importação */
+.drop{min-width:0;display:flex;align-items:center;gap:16px;padding:16px 18px;border:1.5px dashed var(--line2);border-radius:var(--r);background:var(--panel);transition:.15s}
+.drop.over{border-color:var(--brand);background:var(--brand2)}
+.drop .ico{width:42px;height:42px;border-radius:11px;background:var(--brand2);color:var(--brand);display:grid;place-items:center;flex:none}.drop .ico svg{width:22px;height:22px}
+.drop .txt{flex:1;min-width:0}.drop h2{margin:0;font-size:16px;letter-spacing:-.3px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.drop p{margin:3px 0 0;color:var(--soft);font-size:12px}
+.drop.loaded{border-style:solid;border-color:var(--line)}
+.prog{height:3px;border-radius:9px;background:var(--line);overflow:hidden;margin-top:10px}.prog i{display:block;height:100%;width:0;background:var(--brand);transition:width .25s}
+#status{margin:6px 0 0;font-size:11px;color:var(--faint);min-height:15px}
+.warning{margin-top:12px;padding:10px 14px;border-radius:10px;font-size:12px;background:var(--badbg);color:var(--bad);border:1px solid transparent}
+.warning.soft{background:var(--warnbg);color:var(--warn)}.warning.ok{background:var(--okbg);color:var(--ok)}
+/* indicadores */
+.metrics{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:10px;margin-top:14px}
+.metric{background:var(--panel);border:1px solid var(--line);border-radius:var(--r);padding:12px 14px;box-shadow:var(--shadow);min-width:0}
+.metric span{display:block;font-size:11px;color:var(--soft);font-weight:600}
+.metric strong{display:block;font-size:clamp(17px,1.5vw,24px);letter-spacing:-.6px;margin:3px 0 1px;font-variant-numeric:tabular-nums;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.metric small{display:block;font-size:10.5px;color:var(--faint);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.metric:nth-child(4) strong{color:var(--ok)}.metric:nth-child(6) strong{color:var(--bad)}
+/* visão filial + alertas */
+.insights{display:grid;grid-template-columns:1.35fr 1fr;gap:12px;margin-top:12px}
+.insights .panel{padding:14px 16px}
+.bars{display:grid;gap:7px}
+.bar{display:grid;grid-template-columns:118px 1fr auto;gap:10px;align-items:center;font-size:12px;cursor:pointer;padding:3px 4px;border-radius:7px}
+.bar:hover,.bar.sel{background:var(--bg)}.bar .nm{white-space:nowrap;overflow:hidden;text-overflow:ellipsis;font-weight:600}
+.bar .tr{height:8px;border-radius:9px;background:var(--line);overflow:hidden}.bar .tr i{display:block;height:100%;border-radius:9px;background:var(--brand)}
+.bar .vl{font-variant-numeric:tabular-nums;color:var(--soft);font-size:11.5px;white-space:nowrap}
+.alerts{display:flex;flex-wrap:wrap;gap:6px}
+.al{display:inline-flex;gap:6px;align-items:center;padding:5px 9px;border-radius:8px;border:1px solid var(--line);background:var(--panel);cursor:pointer;font-size:11.5px}
+.al b{font-variant-numeric:tabular-nums}.al:hover,.al.sel{border-color:var(--brand);color:var(--brand)}
+.al.r{background:var(--badbg);border-color:transparent;color:var(--bad)}
+#sens{margin:12px 0 0;font-size:11px;color:var(--faint);line-height:1.5}
+/* tabela */
+.work{margin-top:12px;padding:0 0 12px}
+.work .wh{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:14px 16px 0;flex-wrap:wrap}
+.work h3{margin:0;font-size:14px}#scope{margin:2px 0 0;font-size:11.5px;color:var(--soft)}
+.tabs{display:flex;gap:4px;padding:10px 16px 0;border-bottom:1px solid var(--line);overflow-x:auto}
+.tabs button{border:0;background:none;padding:9px 10px 10px;cursor:pointer;color:var(--soft);font-weight:600;font-size:12px;border-bottom:2px solid transparent;white-space:nowrap}
+.tabs button.active{color:var(--brand);border-bottom-color:var(--brand)}.tabs button:hover{color:var(--ink)}
+.filters{display:grid;grid-template-columns:2fr 1fr 1.3fr;gap:8px;padding:12px 16px 0}
+.chips{padding:8px 16px 0;display:flex;flex-wrap:wrap;gap:4px}.chips:empty{display:none}
+.pill{display:inline-block;font-size:10.5px;padding:2px 7px;border-radius:6px;background:var(--bg);color:var(--soft);border:1px solid var(--line);margin:1px;white-space:nowrap}
+.scroll{margin:10px 16px 0;border:1px solid var(--line);border-radius:10px;overflow:auto;max-height:calc(100vh - 250px)}
+table{border-collapse:separate;border-spacing:0;width:100%;font-size:12px;white-space:nowrap}
+th,td{padding:8px 10px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
+th{position:sticky;top:0;z-index:2;background:var(--bg);font-size:10.5px;text-transform:uppercase;letter-spacing:.3px;color:var(--soft);font-weight:700}
+td.num,th.num{text-align:right;font-variant-numeric:tabular-nums}tbody tr:hover td{background:var(--bg)}
+tfoot td{position:sticky;bottom:0;background:var(--brand2);font-weight:700;border-top:1px solid var(--line2)}
+.muted{color:var(--faint);font-size:10.5px}.good{color:var(--ok)}
+.qty{width:78px;height:28px;padding:0 6px;text-align:right;font-weight:700;border:1px solid var(--line2);border-radius:7px;background:var(--panel)}
+.qty:focus{outline:2px solid var(--brand);outline-offset:0}.qty.edited{background:var(--warnbg);border-color:#d99a3c;color:var(--warn)}
+.pager{display:flex;justify-content:space-between;align-items:center;padding:10px 16px 0}.pager .btns{display:flex;gap:6px}
+/* barra fixa */
+.dock{position:fixed;left:0;right:0;bottom:0;z-index:25;background:var(--panel);border-top:1px solid var(--line);box-shadow:0 -6px 24px #0f1b2d10}
+.dock .in{max-width:1880px;margin:0 auto;padding:10px 20px;display:flex;align-items:center;gap:12px}
+.tot{display:flex;gap:20px;align-items:baseline;flex-wrap:wrap}.tot div{font-size:11px;color:var(--soft)}.tot b{display:block;font-size:17px;color:var(--ink);letter-spacing:-.4px;font-variant-numeric:tabular-nums}
+.dock .sp{flex:1}
+.foot{margin-top:12px;padding:14px 16px;font-size:11.5px;color:var(--soft);line-height:1.65}.foot summary{cursor:pointer;font-weight:650;color:var(--ink)}
+@media(max-width:1280px){.metrics{grid-template-columns:repeat(3,minmax(0,1fr))}.insights{grid-template-columns:1fr}}
+@media(max-width:980px){.shell{grid-template-columns:minmax(0,1fr)}.side{position:static;max-height:none;order:2}main{min-width:0}.crumb b{max-width:30vw}.filters{grid-template-columns:1fr}.chip.hide-s{display:none}}
+@media(max-width:600px){.metrics{grid-template-columns:repeat(2,minmax(0,1fr))}.top{padding:0 12px;gap:8px}.brand small,.crumb{display:none}.shell{padding:12px 10px 120px}.dock .in{flex-wrap:wrap;padding:10px 12px}.tot b{font-size:15px}}
+</style></head><body>
+<header class="top">
+  <div class="logo"><svg class="i" viewBox="0 0 24 24"><path d="M4 19V10l4-3v12M10 19V5l4 3v11M16 19v-7l4-3v10"/></svg></div>
+  <div class="brand"><b>Central de Compras</b><small>WinThor · Rotina 227 · Motor analítico V5.0</small></div>
+  <div class="crumb"><span>Fornecedor</span><b id="supplier">Nenhum relatório carregado</b></div>
+  <span class="sp"></span>
+  <span class="chip hide-s" id="chipUnits"><span class="dot"></span>Unidades a confirmar</span>
+  <span class="chip hide-s" id="chipRound">Caixa fechada</span>
+  <button class="tbtn icon" id="themeBtn" title="Tema claro/escuro" aria-label="Alternar tema"><svg class="i" viewBox="0 0 24 24"><path d="M20 15.2A8.8 8.8 0 0 1 8.8 4 9 9 0 1 0 20 15.2Z"/></svg></button>
+  <label class="tbtn primary" style="margin:0"><svg class="i" viewBox="0 0 24 24"><path d="M12 16V4m-5 5 5-5 5 5M4 15v4a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-4"/></svg>Importar PDF<input id="file" type="file" accept="application/pdf,.pdf" hidden></label>
+</header>
+<div class="shell">
+  <aside class="side"><div class="panel">
+    <div class="ph"><h3>Parâmetros de reposição</h3><button id="recalc" class="btn" title="Recalcular">Recalcular</button></div>
+    <div class="grp">Demanda</div>
+    <div class="two"><div><label for="cover">Cobertura (dias)</label><input id="cover" type="number" min="1" max="365" value="45"></div>
+    <div><label for="margin">Mg mínima (%)</label><input id="margin" type="number" value="15" step="0.1"></div></div>
+    <label for="base">Base da demanda</label><select id="base"><option value="mes">Mês do relatório (padrão)</option><option value="ant">Média Ant1–Ant3</option><option value="max">Maior entre Mês e média</option><option value="rup">Corrigida (sem meses em ruptura)</option></select>
+    <label for="age">Custo defasado após (dias)</label><input id="age" type="number" min="0" value="90">
+    <div class="grp">Pedido</div>
+    <label for="rmode">Arredondar pedido</label><select id="rmode"><option value="cx">Caixa fechada (padrão)</option><option value="un">Unidade exata</option><option value="u10">Múltiplo de 10 unidades</option></select>
+    <label for="show">Exibir pedido em</label><select id="show"><option value="cx">Caixas (CX)</option><option value="un">Unidades (UN)</option><option value="cxun">Caixas e unidades (CX / UN)</option></select>
+    <div class="two"><div><label for="minVal">Pedido mín. (R$)</label><input id="minVal" type="number" min="0" step="0.01" placeholder="—"></div>
+    <div><label for="minCx">Pedido mín. (cx)</label><input id="minCx" type="number" min="0" step="1" placeholder="—"></div></div>
+    <div class="grp">Unidades do relatório</div>
+    <label for="giro">Giro mensal</label><select id="giro"><option value="cx">Caixas</option><option value="un">Unidades</option></select>
+    <div class="two"><div><label for="stock">Estoque</label><select id="stock"><option value="cx">Caixas</option><option value="un">Unidades</option></select></div>
+    <div><label for="pending">Pendente</label><select id="pending"><option value="un">Unidades</option><option value="cx">Caixas</option></select></div></div>
+    <label class="confirm"><input id="confirmed" type="checkbox"><span>Confirmei as unidades no WinThor para este relatório</span></label>
+    <div class="note" id="evidence" hidden></div>
+    <details class="sidehelp"><summary>Como editar quantidades</summary>Clique na coluna Pedido e digite (Enter ou ↑/↓ passam de linha; apague para voltar ao cálculo). No PDF anotado a quantidade em vermelho é um campo editável: altere, salve e importe o PDF aqui para atualizar os totais. Edições ficam salvas neste navegador.</details>
+  </div></aside>
+  <main>
+    <section class="drop" id="drop">
+      <div class="ico"><svg class="i" viewBox="0 0 24 24"><path d="M13 3H6a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V10zM13 3v7h7M8 14h8M8 17h5"/></svg></div>
+      <div class="txt"><h2 id="dropTitle">Arraste o PDF da Rotina 227 aqui</h2><p id="fileinfo">ou use “Importar PDF” no topo · o arquivo é lido só no seu navegador</p>
+        <div class="prog"><i id="progress"></i></div><p id="status" role="status">Aguardando importação do PDF.</p></div>
+    </section>
+    <div id="blocked" class="warning" hidden></div>
+    <div class="metrics" id="metrics"></div>
+    <div class="insights" id="insights" hidden>
+      <div class="panel"><div class="ph"><h3>Pedido por filial</h3><small id="barsHint">clique para filtrar</small></div><div class="bars" id="bars"></div></div>
+      <div class="panel"><div class="ph"><h3>Alertas</h3><small>clique para filtrar</small></div><div class="alerts" id="alerts"></div><p id="sens"></p></div>
+    </div>
+    <section class="panel work" id="work">
+      <div class="wh"><div><h3>Pedido analítico</h3><p id="scope">Importe um relatório para ver o pedido.</p></div><button id="clearEdits" class="btn" hidden>Descartar edições</button></div>
+      <div class="tabs" id="tabs"><button data-tab="detail" class="active">Produto / filial</button><button data-tab="sku">Consolidado SKU</button><button data-tab="branch">Por filial</button><button data-tab="alerts">Alertas</button><button data-tab="manual">Anotações do comprador</button><button data-tab="reject">Revisar dados</button></div>
+      <div class="filters"><input id="search" placeholder="Buscar código, EAN ou descrição  ( / )"><select id="branch"><option value="">Todas as filiais</option></select><select id="filter"><option value="all">Todos os registros</option></select></div>
+      <div id="flagcounts" class="chips" hidden></div>
+      <div class="scroll"><table id="table"><thead></thead><tbody></tbody><tfoot></tfoot></table></div>
+      <div class="pager"><span id="paging" class="muted"></span><div class="btns"><button id="prev" class="btn">Anterior</button><button id="next" class="btn">Próxima</button></div></div>
+    </section>
+    <details class="panel foot"><summary>Critérios de auditoria e privacidade</summary>Extração por coordenadas com colunas calibradas pelo cabeçalho de cada página; texto impresso em dobro e códigos de barras curtos são tratados. Demanda = Mês do relatório (ou a base escolhida) × cobertura ÷ 30, menos Disp e Pendente; arredondamento por caixa fechada, unidade exata ou múltiplo de 10 unidades, sempre para cima, em aritmética exata. Alertas: possível ruptura, item novo, sem venda, margem crítica (Mg-Atual é markup), custo defasado, excesso de estoque e divergências de leitura. Anotações à mão no PDF são só referência. Registros com dados ausentes, ambíguos ou duplicados ficam fora do total. Tudo é processado no seu navegador; as bibliotecas de leitura e exportação vêm de CDN.</details>
+  </main>
+</div>
+<div class="dock"><div class="in">
+  <div class="tot"><div>Pedido<b id="dkQty">—</b></div><div>Investimento<b id="dkVal">—</b></div><div>Itens com pedido<b id="dkItems">—</b></div></div>
+  <span class="sp"></span>
+  <button id="csv" class="btn">CSV</button><button id="excel" class="btn">Excel</button><button id="pdf" class="btn primary">PDF anotado</button>
+</div></div>
 <script>
 /* ===== Motor WinThor 227 v3 — extração, validação e cálculo (funções puras) ===== */
 // Número pt-BR ("1.234,56", "8,42") ou com ponto decimal ("12.49"). Grupos de 3 após ponto sem vírgula = milhar.
@@ -145,7 +282,8 @@ function applyMinimum(rows,opts){let ok=rows.filter(r=>r.needU!=null),cx=ok.redu
   for(let r of rows)if(r.extraU)r.flags.push('Rateio pedido mínimo');
   return res}
 
-</script><script>
+</script>
+<script>
 const $=id=>document.getElementById(id);
 let edits=new Map,editKey='',source,base=[],rows=[],minRes=null,ext={orphans:[],noHeader:[],dxMax:0},evidence=null,tab='detail',page=0,bytes=null,opts={},busy=false,timing={};
 const nf=new Intl.NumberFormat('pt-BR'),money=new Intl.NumberFormat('pt-BR',{style:'currency',currency:'BRL'});
@@ -333,4 +471,46 @@ $('prev').onclick=()=>{page--;render()};$('next').onclick=()=>{page++;render()};
 $('file').onchange=e=>{let f=e.target.files[0];if(f)task(()=>importFile(f));e.target.value=''};
 setEnabled();render();status('Aguardando importação do PDF.',0);
 
-</script></body></html>
+</script>
+<script>/* ===== Interface do protótipo: tema, arrastar PDF, painéis de filial/alertas e barra de totais ===== */
+(()=>{const g=id=>document.getElementById(id);
+  try{if(localStorage.getItem('w227theme')==='dark')document.body.classList.add('dark')}catch(e){}
+  g('themeBtn').onclick=()=>{let d=document.body.classList.toggle('dark');try{localStorage.setItem('w227theme',d?'dark':'light')}catch(e){}};
+  // arrastar e soltar o PDF em qualquer lugar da página
+  const dz=g('drop');let depth=0;
+  document.addEventListener('dragenter',e=>{if(e.dataTransfer?.types?.includes('Files')){depth++;dz.classList.add('over')}});
+  document.addEventListener('dragover',e=>{if(e.dataTransfer?.types?.includes('Files'))e.preventDefault()});
+  document.addEventListener('dragleave',()=>{if(--depth<=0){depth=0;dz.classList.remove('over')}});
+  document.addEventListener('drop',e=>{if(!e.dataTransfer?.files?.length)return;e.preventDefault();depth=0;dz.classList.remove('over');
+    let f=e.dataTransfer.files[0];if(/\.pdf$/i.test(f.name)||f.type==='application/pdf')task(()=>importFile(f));else status('Solte um arquivo PDF da Rotina 227.',0)});
+  // atalho: "/" vai para a busca
+  document.addEventListener('keydown',e=>{if(e.key==='/'&&!/INPUT|SELECT|TEXTAREA/.test(document.activeElement?.tagName||'')){e.preventDefault();g('search').focus()}});
+  const roundTxt={cx:'Caixa fechada',un:'Unidade exata',u10:'Múltiplo de 10 un'};
+  function qtyTotal(s){return opts.rmode!=='cx'||opts.show==='un'?`${fmt(s.un)} un`:opts.show==='cxun'?`${cxFmt(s.cx)} cx · ${fmt(s.un)} un`:`${cxFmt(s.cx)} cx`}
+  function extras(){
+    if(!source){g('insights').hidden=true;return}
+    let s=summarize(rows);
+    g('dropTitle').textContent=source.name;dz.classList.add('loaded');
+    let cu=g('chipUnits');cu.innerHTML=`<span class="dot${opts.confirmed?' on':''}"></span>${opts.confirmed?'Unidades confirmadas':'Unidades a confirmar'}`;
+    g('chipRound').textContent=roundTxt[opts.rmode]||'';
+    g('dkQty').textContent=qtyTotal(s);g('dkVal').textContent=cash(s.total)+(s.reject?' *':'');g('dkVal').title=s.reject?`Total parcial: ${s.reject} registros fora do total`:'';
+    g('dkItems').textContent=fmt(rows.filter(r=>r.u>0).length);
+    // pedido por filial
+    let gs=grouped(rows,'branch').filter(x=>x.key!=null),mx=Math.max(1,...gs.map(x=>x.total)),sel=g('branch').value;
+    gs.sort((a,b)=>b.total-a.total);
+    g('bars').innerHTML=gs.map(x=>`<div class="bar${String(x.key)===sel?' sel':''}" data-b="${x.key}"><span class="nm">${esc(x.desc)}</span><span class="tr"><i style="width:${(x.total/mx*100).toFixed(1)}%"></i></span><span class="vl">${qtyTotal(x)} · ${cash(x.total)}</span></div>`).join('')||'<span class="muted">Sem dados</span>';
+    // alertas clicáveis
+    let c={};for(let r of rows)for(let f of r.flags)if(!INFO.has(f))c[f]=(c[f]||0)+1;
+    let fv=g('filter').value;
+    g('alerts').innerHTML=Object.entries(c).sort((a,b)=>b[1]-a[1]).map(([f,n])=>`<span class="al${RED.has(f)?' r':''}${fv==='f:'+f?' sel':''}" data-f="${esc(f)}">${esc(f)} <b>${fmt(n)}</b></span>`).join('')
+      +(s.reject?`<span class="al r" data-tab="reject">Revisar dados <b>${fmt(s.reject)}</b></span>`:'')||'<span class="muted">Nenhum alerta</span>';
+    g('insights').hidden=false}
+  const baseRender=render;render=function(){baseRender.apply(this,arguments);extras()};
+  g('bars').addEventListener('click',e=>{let b=e.target.closest('[data-b]');if(!b)return;g('branch').value=g('branch').value===b.dataset.b?'':b.dataset.b;page=0;render()});
+  g('alerts').addEventListener('click',e=>{let a=e.target.closest('.al');if(!a)return;
+    if(a.dataset.tab){document.querySelector(`#tabs button[data-tab="${a.dataset.tab}"]`)?.click();g('work')?.scrollIntoView({behavior:'smooth'});return}
+    let v='f:'+a.dataset.f;g('filter').value=g('filter').value===v?'all':v;if(g('filter').value!==v&&g('filter').value!=='all')g('filter').value='all';page=0;render()});
+  extras();
+})();
+</script>
+</body></html>
