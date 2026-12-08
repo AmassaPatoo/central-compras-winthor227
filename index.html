@@ -1,6 +1,6 @@
 <!doctype html><html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Central de Compras | WinThor 227</title><style>
 :root{--ink:#14263b;--muted:#64748b;--line:#e0e7ef;--bg:#f3f6fa;--blue:#1459b4;--navy:#10253d;--red:#a32830}*{box-sizing:border-box}body{margin:0;font:14px system-ui,Segoe UI,sans-serif;color:var(--ink);background:var(--bg)}header{background:var(--navy);color:white;padding:23px 4%;display:flex;justify-content:space-between;align-items:center;gap:15px}header h1{font-size:23px;margin:0 0 5px;letter-spacing:-.6px}header small{color:#b7c9dc}.tag{border:1px solid #607389;border-radius:6px;padding:7px 11px;font-size:11px;letter-spacing:1px}main{max-width:1550px;margin:auto;padding:25px 3% 50px}.card{background:white;border:1px solid var(--line);border-radius:11px;padding:18px;margin-bottom:16px}.head{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}h2{font-size:16px;margin:0 0 10px}h3{margin:0;font-size:14px}p{line-height:1.55;margin:6px 0;color:var(--muted)}button,.filebtn{cursor:pointer;border:1px solid #cbd5e1;background:white;color:var(--ink);padding:10px 14px;border-radius:7px;font-weight:650;font-size:13px;display:inline-flex;align-items:center;gap:7px}button:hover,.filebtn:hover{background:#eef4fa}.primary{background:var(--blue);color:white;border-color:var(--blue)}.primary:hover{background:#104b98}button:disabled{opacity:.45;cursor:not-allowed}.toolbar{display:flex;gap:8px;flex-wrap:wrap;align-items:center}.grid{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:12px}.metrics{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:12px;margin-bottom:16px}.metric{background:white;border:1px solid var(--line);border-radius:10px;padding:17px}.metric span{font-size:12px;color:var(--muted)}.metric strong{display:block;font-size:25px;margin:7px 0;letter-spacing:-.7px;font-variant-numeric:tabular-nums}.metric small{color:var(--muted)}label{display:block;font-size:12px;color:var(--muted);font-weight:650;margin-bottom:6px}input,select{width:100%;min-width:0;font:inherit;color:var(--ink);background:#fff;border:1px solid #cbd5e1;border-radius:7px;padding:10px}input[type=checkbox]{width:auto;accent-color:var(--blue)}.warning{background:#fff4f3;border:1px solid #edc3c0;color:#9b2626;border-radius:9px;padding:13px 16px;margin-bottom:16px;line-height:1.5}.note{background:#f0f5fc;padding:12px 14px;border-radius:7px;color:#385475;line-height:1.5;margin-top:14px}.tabs{display:flex;gap:6px;flex-wrap:wrap;margin:12px 0}.tabs button.active{background:var(--navy);color:white;border-color:var(--navy)}.scroll{overflow:auto;max-height:540px;border:1px solid var(--line);border-radius:7px}table{border-collapse:collapse;width:100%;white-space:nowrap;font-size:12px}th,td{padding:10px;text-align:left;border-bottom:1px solid #e7edf3}th{position:sticky;top:0;background:#eaf0f7;z-index:1;font-size:11px;color:#475569}td.num,th.num{text-align:right;font-variant-numeric:tabular-nums}tbody tr:hover{background:#f4f8ff}.pill{font-size:11px;padding:3px 6px;border-radius:4px;background:#edf2f7;display:inline-block;margin:2px;color:#45576c}.bad{background:#fde7e6;color:#9f242c}.good{color:#11684a;font-weight:700}.muted{color:var(--muted)}.pager{display:flex;align-items:center;justify-content:space-between;gap:8px;margin-top:12px}.filters{display:grid;grid-template-columns:2fr 1fr 1fr;gap:10px;margin:12px 0}.bar{height:5px;background:#dbe7f5;border-radius:5px;overflow:hidden;margin-top:8px}.bar i{display:block;background:var(--blue);height:100%;transition:width .2s}#status{font-size:12px;color:var(--muted)}.foot{font-size:12px;color:var(--muted);line-height:1.6}details{margin:10px 0}summary{cursor:pointer;font-weight:650}.nowrap{white-space:nowrap}@media(max-width:1000px){.grid{grid-template-columns:repeat(3,1fr)}.metrics{grid-template-columns:repeat(3,1fr)}}@media(max-width:600px){header h1{font-size:19px}.grid,.metrics{grid-template-columns:repeat(2,1fr)}.filters{grid-template-columns:1fr}.metric strong{font-size:20px}main{padding:14px}.card{padding:12px}}.qty{width:74px;padding:5px 6px;text-align:right;font-weight:700;border:1px solid #cbd5e1;border-radius:6px}.qty.edited{border-color:#d97706;background:#fff7e6;color:#9a4b00}.qty:focus{outline:2px solid #2563eb}.warning.soft{background:#fff8ec;border-color:#f0d6a8;color:#8a5a12}.warning.ok{background:#eef8f2;border-color:#bfe3cc;color:#17633f}.chips{margin:0 0 10px;line-height:1.9}tr.redrow{background:#fff6f5}tfoot td{position:sticky;bottom:0;background:#eaf0f7;font-weight:650;border-top:2px solid #cbd5e1}#evidence{margin-top:12px}
-</style></head><body><header><div><h1>Central de Compras</h1><small>WinThor • Rotina 227 / Motor analítico V4.4</small></div><div class="tag">COMPRAS & ESTOQUE</div></header><main>
+</style></head><body><header><div><h1>Central de Compras</h1><small>WinThor • Rotina 227 / Motor analítico V4.5</small></div><div class="tag">COMPRAS & ESTOQUE</div></header><main>
 <section class="card"><div class="head"><div><h2 id="supplier">Nenhum relatório carregado</h2><p id="fileinfo">Importe o PDF da Rotina 227 (Ficha Técnica por Fornecedor) para começar.</p></div><div class="toolbar"><label class="filebtn primary" style="margin:0">Importar PDF<input id="file" type="file" accept="application/pdf,.pdf" hidden style="display:none"></label></div></div><div class="bar"><i id="progress" style="width:0%"></i></div><p id="status" role="status"></p></section>
 <div id="blocked" class="warning" hidden></div>
 <section class="card"><div class="head"><h2>Parâmetros de reposição</h2><button id="recalc" class="primary">Recalcular pedido</button></div><div class="grid">
@@ -13,6 +13,7 @@
 <div><label for="giro">Unidade do giro mensal</label><select id="giro"><option value="cx">Caixas</option><option value="un">Unidades</option></select></div>
 <div><label for="stock">Unidade do estoque</label><select id="stock"><option value="cx">Caixas</option><option value="un">Unidades</option></select></div>
 <div><label for="pending">Unidade do pendente</label><select id="pending"><option value="un">Unidades</option><option value="cx">Caixas</option></select></div>
+<div><label for="rmode">Arredondar pedido</label><select id="rmode"><option value="cx">Caixa fechada (padrão)</option><option value="un">Unidade exata</option><option value="u10">Múltiplo de 10 unidades</option></select></div>
 <div><label for="show">Exibir pedido em</label><select id="show"><option value="cx">Caixas (CX)</option><option value="un">Unidades (UN)</option><option value="cxun">Caixas e unidades (CX / UN)</option></select></div>
 </div><div class="note" id="evidence" hidden></div><div class="note"><label style="color:inherit;margin:0"><input id="confirmed" type="checkbox"> Confirmei as unidades no WinThor para este relatório.</label> A quantidade da coluna Pedido CX pode ser editada (Enter ou setas passam para a próxima linha; apague para voltar ao cálculo); edições ficam salvas neste navegador para o mesmo relatório e vão para o Excel e o PDF. No PDF anotado, a quantidade (vermelho, fonte 11, na coluna Ped CD) é um campo editável: altere no Chrome/Edge/Acrobat, salve e importe o PDF aqui para atualizar os totais; itens sem pedido ficam com o campo em branco; sugestão zero ou negativa fica sem marcação, e nenhuma linha ou célula é pintada. O cálculo usa aritmética exata em centésimos e arredonda para caixa fechada acima.</div></section>
 <div class="metrics" id="metrics"></div>
@@ -104,7 +105,7 @@ function calculate(base,opts){let keys=new Map;for(let r of base){let k=r.code+'
     if(r.notes)flags.push('Nota no PDF');
     if(r.pending>0&&!opts.confirmed)flags.push('Pendente: unidade a confirmar');
     if(!opts.confirmed)flags.push('Unidades não confirmadas');
-    let need=null,demand=null,cov=null;
+    let need=null,needU=null,demand=null,cov=null,step=null;
     if(!errors.length){let g=opts.giro==='cx'?r.emb:1,s=opts.stock==='cx'?r.emb:1,p=opts.pending==='cx'?r.emb:1;
       // demanda mensal ×3 em centésimos (permite média de 3 meses sem dízima)
       let m3=c100(r.month)*3,a3=hasA?c100(r.ant1)+c100(r.ant2)+c100(r.ant3):m3;
@@ -112,33 +113,36 @@ function calculate(base,opts){let keys=new Map;for(let r of base){let k=r.code+'
       let valid=hasA?A.filter((v,i)=>newItem?i<3-lead0:!rupM[i]):[],c3=valid.length?Math.round(valid.reduce((n,v)=>n+c100(v),0)*3/valid.length):m3;
       let d3=opts.base==='ant'?a3:opts.base==='max'?Math.max(m3,a3):opts.base==='rup'?Math.max(m3,c3):m3;
       demand=d3/300;
-      let days=opts.cover+(opts.useLead?opts.lead||0:0),den=9000*r.emb;
+      let days=opts.cover+(opts.useLead?opts.lead||0:0);
       let numer=d3*g*days-90*(c100(r.stock)*s+c100(r.pending)*p); // unidades × 9000
-      if(numer<=0)need=0;else{let q=Math.floor(numer/den),rem=numer-q*den;need=q+(rem*100>(opts.round||0)*den?1:0)}
+      // arredondamento: caixa fechada (Emb), unidade exata (1) ou múltiplo de 10 unidades — sempre para cima
+      step=opts.rmode==='un'?1:opts.rmode==='u10'?10:r.emb;
+      needU=numer<=0?0:Math.ceil(numer/(9000*step))*step;need=needU/r.emb;
       cov={g,s,p,dU:d3*g/300};
       let onHand=r.stock*s+r.pending*p;
       if(cov.dU>0&&onHand/(cov.dU/30)>3*days)flags.push('Excesso de estoque');
       if(Number.isFinite(r.daily)&&Math.abs(r.month-r.daily*30)>Math.max(1.5,r.month*.4))flags.push('Mês diverge de Dia×30')}
-    return {...r,_cov:cov,flags,errors,need,extra:0,demand,abc:abc.get(r.code)||'C',markup:r.margin,bruta:r.price>0&&r.unit>0?(r.price-r.unit)/r.price*100:null}});
+    return {...r,_cov:cov,flags,errors,need,needU,step,extra:0,extraU:0,demand,abc:abc.get(r.code)||'C',markup:r.margin,bruta:r.price>0&&r.unit>0?(r.price-r.unit)/r.price*100:null}});
   let min=applyMinimum(rows,opts);
-  for(let r of rows){r.cx=r.need==null?null:r.need+r.extra;r.total=r.cx==null?null:r.cx*r.emb*c100(r.unit)/100;
-    r.covAfter=r._cov&&r._cov.dU>0?Math.round((r.stock*r._cov.s+r.pending*r._cov.p+r.cx*r.emb)/(r._cov.dU/30)):null}
+  for(let r of rows){r.extra=r.extraU/r.emb;r.u=r.needU==null?null:r.needU+r.extraU;r.cx=r.u==null?null:r.u/r.emb;r.total=r.u==null?null:r.u*c100(r.unit)/100;
+    if(r.u>0&&opts.rmode!=='cx'&&r.emb>1&&r.u%r.emb)r.flags.push('Fração de caixa');
+    r.covAfter=r._cov&&r._cov.dU>0?Math.round((r.stock*r._cov.s+r.pending*r._cov.p+r.u)/(r._cov.dU/30)):null}
   return {rows,min}}
 /* Pedido mínimo: completa caixa a caixa nos SKUs Curva A (depois B, C) sem margem crítica,
    escolhendo sempre a filial com menor cobertura projetada; teto = 2× a cobertura desejada. */
-function applyMinimum(rows,opts){let ok=rows.filter(r=>r.need!=null),cx=ok.reduce((n,r)=>n+r.need,0),sum=ok.reduce((n,r)=>n+r.need*r.emb*c100(r.unit),0)/100;
-  let res={cx,val:sum,minVal:opts.minVal||0,minCx:opts.minCx||0,extraCx:0,extraVal:0,reached:true,short:null};
+function applyMinimum(rows,opts){let ok=rows.filter(r=>r.needU!=null),cx=ok.reduce((n,r)=>n+r.needU/r.emb,0),sum=ok.reduce((n,r)=>n+r.needU*c100(r.unit),0)/100;
+  let res={cx,val:sum,minVal:opts.minVal||0,minCx:opts.minCx||0,extraCx:0,extraU:0,extraVal:0,reached:true,short:null};
   if(!(res.minVal>0||res.minCx>0))return res;
   const met=()=>cx>=res.minCx&&sum+1e-9>=res.minVal;if(met())return res;
   let cap=(opts.cover+(opts.useLead?opts.lead||0:0))*2;
   for(let tier of ['A','B','C']){let cand=ok.filter(r=>r.abc===tier&&r._cov.dU>0&&!r.flags.includes('Margem crítica'));
     while(!met()){let best=null,bc=Infinity;
-      for(let r of cand){let units=r.stock*r._cov.s+r.pending*r._cov.p+(r.need+r.extra)*r.emb,cov=units/(r._cov.dU/30);
-        if(cov+r.emb/(r._cov.dU/30)>cap)continue;if(cov<bc||(cov===bc&&(r.margin??-1e9)>(best.margin??-1e9))){bc=cov;best=r}}
-      if(!best)break;best.extra++;cx++;sum+=best.emb*c100(best.unit)/100;res.extraCx++;res.extraVal+=best.emb*c100(best.unit)/100}
+      for(let r of cand){let units=r.stock*r._cov.s+r.pending*r._cov.p+r.needU+r.extraU,cov=units/(r._cov.dU/30);
+        if(cov+r.step/(r._cov.dU/30)>cap)continue;if(cov<bc||(cov===bc&&(r.margin??-1e9)>(best.margin??-1e9))){bc=cov;best=r}}
+      if(!best)break;let st=best.step,v=st*c100(best.unit)/100;best.extraU+=st;cx+=st/best.emb;sum+=v;res.extraU+=st;res.extraCx+=st/best.emb;res.extraVal+=v}
     if(met())break}
   res.reached=met();if(!res.reached)res.short={cx:Math.max(0,res.minCx-cx),val:Math.max(0,res.minVal-sum)};
-  for(let r of rows)if(r.extra)r.flags.push('Rateio pedido mínimo');
+  for(let r of rows)if(r.extraU)r.flags.push('Rateio pedido mínimo');
   return res}
 
 </script><script>
@@ -148,27 +152,30 @@ const nf=new Intl.NumberFormat('pt-BR'),money=new Intl.NumberFormat('pt-BR',{sty
 const fmt=v=>v==null?'—':Number.isNaN(v)?'?':nf.format(v),cash=v=>v==null?'—':money.format(v),esc=v=>String(v??'—').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const branches={3:'03 Betânia',4:'04 Barreira',5:'05 Hiper',6:'06 Cidade de Deus',7:'07 Flores',8:'08 Japiim',9:'09 Parque 10',10:'10 Bola Produtor',12:'12 Torres',13:'13 Alvorada',14:'14 Shop Leste',2:'02 CONEF'};
 const branchName=n=>branches[n]||String(n??'—');
-const INFO=new Set(['Unidades não confirmadas','Sem histórico na filial','Nota no PDF','Rateio pedido mínimo','Qtd. editada']); // não contam como alerta comercial
+const INFO=new Set(['Unidades não confirmadas','Sem histórico na filial','Nota no PDF','Rateio pedido mínimo','Qtd. editada','Fração de caixa']); // não contam como alerta comercial
 const RED=new Set(['Margem crítica','Possível ruptura']);
 const isAlert=r=>r.flags.some(f=>!INFO.has(f));
 function status(s,p=100){$('status').textContent=s;$('progress').style.width=p+'%'}
 const numIn=id=>{let v=$(id).value.trim();return v===''?0:Number(v)};
-function config(){return {cover:Number($('cover').value),margin:Number($('margin').value),age:Number($('age').value),base:$('base').value,minVal:numIn('minVal'),minCx:numIn('minCx'),giro:$('giro').value,stock:$('stock').value,pending:$('pending').value,lead:0,useLead:false,round:0,show:$('show').value,confirmed:$('confirmed').checked,date:source.date}}
-function summarize(a){return {count:a.length,un:a.reduce((n,r)=>n+(r.cx!=null&&r.emb>0?r.cx*r.emb:0),0),need:a.reduce((n,r)=>n+(r.need??0),0),extra:a.reduce((n,r)=>n+(r.extra??0),0),cx:a.reduce((n,r)=>n+(r.cx??0),0),total:Math.round(a.reduce((n,r)=>n+(r.total??0),0)*100)/100,reject:a.filter(r=>r.errors.length).length,alerts:a.filter(isAlert).length,manual:a.reduce((n,r)=>n+(Number.isFinite(r.manual)?r.manual:0),0),edited:a.filter(r=>r.edited).length}}
-function qtyText(r,cx,mode){if(cx==null)return 'REVISAR';if(cx<=0)return '';let c=!r.edited&&r.extra?`${r.need}+${r.extra}`:String(cx),u=r.emb>0?nf.format(cx*r.emb):'?';
+function config(){return {cover:Number($('cover').value),margin:Number($('margin').value),age:Number($('age').value),base:$('base').value,minVal:numIn('minVal'),minCx:numIn('minCx'),giro:$('giro').value,stock:$('stock').value,pending:$('pending').value,lead:0,useLead:false,round:0,rmode:$('rmode').value,show:$('show').value,confirmed:$('confirmed').checked,date:source.date}}
+function summarize(a){return {count:a.length,un:a.reduce((n,r)=>n+(r.u??0),0),needU:a.reduce((n,r)=>n+(r.needU??0),0),extraU:a.reduce((n,r)=>n+(r.extraU??0),0),need:a.reduce((n,r)=>n+(r.need??0),0),extra:a.reduce((n,r)=>n+(r.extra??0),0),cx:a.reduce((n,r)=>n+(r.cx??0),0),total:Math.round(a.reduce((n,r)=>n+(r.total??0),0)*100)/100,reject:a.filter(r=>r.errors.length).length,alerts:a.filter(isAlert).length,manual:a.reduce((n,r)=>n+(Number.isFinite(r.manual)?r.manual:0),0),edited:a.filter(r=>r.edited).length}}
+const cxFmt=v=>nf.format(Math.round(v*100)/100);
+function qtyText(r,cx,mode){let q=r.u;if(q==null)return 'REVISAR';if(q<=0)return '';let whole=r.emb>0&&q%r.emb===0;
+  let c=!whole?cxFmt(q/r.emb):!r.edited&&r.extraU&&opts.rmode==='cx'?`${r.needU/r.emb}+${r.extraU/r.emb}`:String(q/r.emb),u=nf.format(q);
   return mode==='un'?`${u} UN`:mode==='cxun'?`${c} CX / ${u} UN`:`${c} CX`}
 const rkey=r=>`${r.code}_${r.branch}_${r.page}_${Math.round(r.y*10)}`;
 function saveEdits(){try{localStorage.setItem(editKey,JSON.stringify([...edits]))}catch(e){}}
 function loadEdits(){edits=new Map;try{let v=JSON.parse(localStorage.getItem(editKey)||'[]');if(Array.isArray(v))edits=new Map(v)}catch(e){}}
 // aplica a quantidade digitada pelo comprador por cima do cálculo (o cálculo original fica guardado em r.calc)
-function applyEdits(){for(let r of rows){r.calc=r.cx;r.edited=false;if(!edits.has(rkey(r)))continue;let q=edits.get(rkey(r));
-    r.cx=q;r.edited=true;r.total=r.emb>0&&r.unit>0?q*r.emb*Math.round(r.unit*100)/100:null;r.flags.push('Qtd. editada');
-    if(r._cov&&r._cov.dU>0)r.covAfter=Math.round((r.stock*r._cov.s+r.pending*r._cov.p+q*r.emb)/(r._cov.dU/30))}}
+function applyEdits(){for(let r of rows){r.calc=r.u;r.edited=false;if(!edits.has(rkey(r)))continue;let q=edits.get(rkey(r)); // q em unidades
+    r.u=q;r.cx=r.emb>0?q/r.emb:null;r.edited=true;r.total=r.unit>0?q*Math.round(r.unit*100)/100:null;r.flags.push('Qtd. editada');
+    if(r._cov&&r._cov.dU>0)r.covAfter=Math.round((r.stock*r._cov.s+r.pending*r._cov.p+q)/(r._cov.dU/30))}}
 function setEdit(i,v){let r=rows[i];if(!r)return;v=String(v).trim();
-  if(v===''||(r.calc!=null&&Number(v)===r.calc))edits.delete(rkey(r));
-  else{let q=Number(v);if(!Number.isInteger(q)||q<0||q>99999){alert('Informe um número inteiro de caixas (0 ou mais).');render();return}edits.set(rkey(r),q)}
+  let inU=opts.rmode!=='cx',n=Number(v),q=inU?n:n*r.emb; // campo em unidades (modos UN/10) ou caixas
+  if(v===''||(r.calc!=null&&q===r.calc))edits.delete(rkey(r));
+  else{if(!Number.isInteger(n)||n<0||n>999999||!(r.emb>0)){alert(`Informe um número inteiro de ${inU?'unidades':'caixas'} (0 ou mais).`);render();return}edits.set(rkey(r),q)}
   saveEdits();recalc(true)}
-function setSource(data,raw){source=data;setEnabled();editKey='w227v2:'+data.name+'|'+data.date+'|'+data.supplier;loadEdits();bytes=raw;let t=performance.now();ext=extract(data.pages);base=ext.rows;timing.extract=Math.round(performance.now()-t);
+function setSource(data,raw){source=data;setEnabled();editKey='w227v3:'+data.name+'|'+data.date+'|'+data.supplier;loadEdits();bytes=raw;let t=performance.now();ext=extract(data.pages);base=ext.rows;timing.extract=Math.round(performance.now()-t);
   evidence=unitEvidence(base);
   if(evidence.verdict==='cx'||evidence.verdict==='un'){$('giro').value=evidence.verdict;$('stock').value=evidence.verdict}
   $('supplier').textContent=data.supplier;$('fileinfo').textContent=`${data.name} · ${data.pages.length} páginas · emissão ${data.date}`;$('confirmed').checked=false;
@@ -191,8 +198,8 @@ function recalc(keep=false){if(!source)return;let c=config();
   $('blocked').hidden=false;$('blocked').className=sim||source.blocked==='S'?'warning soft':'warning ok';
   $('blocked').innerHTML=esc(bl)+' · '+(sim?'Somente simulação. Não implantar automaticamente.':'Validação comercial e aprovação do comprador ainda necessárias.');
   $('evidence').hidden=false;$('evidence').innerHTML=evidenceText();
-  let minTxt='não informado';if(minRes.minVal>0||minRes.minCx>0)minTxt=minRes.reached?(minRes.extraCx?`${cash(minRes.extraVal)} adicionados para atingir`:'mínimo já atingido'):`faltam ${fmt(minRes.short.cx)} cx / ${cash(minRes.short.val)}`;
-  $('metrics').innerHTML=[['Registros',fmt(s.count),`${fmt(s.count-s.reject)} válidos`],['Necessidade',fmt(s.need)+' cx',`cobertura ${opts.cover} dias`],['Pedido mínimo',!(minRes.minVal>0||minRes.minCx>0)?'—':minRes.extraCx?'+'+fmt(minRes.extraCx)+' cx':minRes.reached?'OK':'Não atingido',minTxt],['Investimento',cash(s.total),(s.reject?'parcial · ':'')+(opts.show==='un'?fmt(s.un)+' un':opts.show==='cxun'?fmt(s.cx)+' cx / '+fmt(s.un)+' un':fmt(s.cx)+' cx')],['Alertas comerciais',fmt(s.alerts),'registros com alerta'],['Revisar dados',fmt(s.reject),'fora dos totais']].map(x=>`<div class="metric"><span>${x[0]}</span><strong>${x[1]}</strong><small>${esc(x[2])}</small></div>`).join('');
+  let minTxt='não informado';if(minRes.minVal>0||minRes.minCx>0)minTxt=minRes.reached?(minRes.extraU?`${cash(minRes.extraVal)} adicionados para atingir`:'mínimo já atingido'):`faltam ${cxFmt(minRes.short.cx)} cx / ${cash(minRes.short.val)}`;
+  $('metrics').innerHTML=[['Registros',fmt(s.count),`${fmt(s.count-s.reject)} válidos`],['Necessidade',opts.rmode==='cx'?fmt(s.need)+' cx':fmt(s.needU)+' un',`cobertura ${opts.cover} dias · ${opts.rmode==='cx'?'caixa fechada':opts.rmode==='un'?'unidade exata':'múltiplo de 10 un'}`],['Pedido mínimo',!(minRes.minVal>0||minRes.minCx>0)?'—':minRes.extraU?(opts.rmode==='cx'?'+'+cxFmt(minRes.extraCx)+' cx':'+'+fmt(minRes.extraU)+' un'):minRes.reached?'OK':'Não atingido',minTxt],['Investimento',cash(s.total),(s.reject?'parcial · ':'')+(opts.show==='un'?fmt(s.un)+' un':opts.show==='cxun'?cxFmt(s.cx)+' cx / '+fmt(s.un)+' un':cxFmt(s.cx)+' cx')],['Alertas comerciais',fmt(s.alerts),'registros com alerta'],['Revisar dados',fmt(s.reject),'fora dos totais']].map(x=>`<div class="metric"><span>${x[0]}</span><strong>${x[1]}</strong><small>${esc(x[2])}</small></div>`).join('');
   let sens=['mes','ant','max','rup'].map(b=>[b,summarize(calculate(base,{...opts,base:b,minVal:0,minCx:0}).rows)]);
   const lbl={mes:'Mês',ant:'Média Ant1–3',max:'Maior',rup:'Corrigida'};
   $('sens').textContent='Sensibilidade da base de demanda (sem rateio): '+sens.map(([b,x])=>`${lbl[b]} ${fmt(x.cx)} cx / ${cash(x.total)}`).join(' · ');
@@ -208,30 +215,32 @@ function grouped(a,key){let m=new Map;for(let r of a){let k=r[key];if(!m.has(k))
   let out=[...m].map(([k,v])=>({key:k,desc:key==='code'?v[0].desc:branchName(k),abc:key==='code'?v[0].abc:'',...summarize(v)}));
   return key==='branch'?out.sort((a,b)=>a.key-b.key):out.sort((a,b)=>b.total-a.total||String(a.key).localeCompare(String(b.key)))}
 const pill=s=>`<span class="pill">${esc(s)}</span>`;
-function cxCell(r){let i=rows.indexOf(r),inp=`<input class="qty${r.edited?' edited':''}" data-i="${i}" type="number" min="0" step="1" inputmode="numeric" value="${r.cx??''}" placeholder="${r.cx==null?'revisar':''}" title="Digite a quantidade em caixas. Apague para voltar ao cálculo.">`;
-  let un=opts.show!=='cx'&&r.cx>0&&r.emb>0?`<div class="muted">= ${fmt(r.cx*r.emb)} un</div>`:'';
-  let note=r.edited?`<div class="muted">calc. ${r.calc==null?'REVISAR':fmt(r.calc)}</div>`:r.extra?`<div class="muted">${fmt(r.need)}+${fmt(r.extra)} rateio</div>`:r.cx==null?`<div class="muted">REVISAR</div>`:'';return inp+un+note}
+function cxCell(r){let i=rows.indexOf(r),inU=opts.rmode!=='cx',val=r.u==null?'':inU?r.u:r.cx,inp=`<input class="qty${r.edited?' edited':''}" data-i="${i}" type="number" min="0" step="1" inputmode="numeric" value="${val}" placeholder="${r.u==null?'revisar':''}" title="Digite a quantidade em ${inU?'unidades':'caixas'}. Apague para voltar ao cálculo.">`;
+  let un=r.u>0&&r.emb>0?(inU?(r.emb>1?`<div class="muted">= ${cxFmt(r.cx)} cx</div>`:''):opts.show!=='cx'?`<div class="muted">= ${fmt(r.u)} un</div>`:''):'';
+  let cv=v=>v==null?'REVISAR':inU?fmt(v)+' un':fmt(v/r.emb)+' cx';
+  let note=r.edited?`<div class="muted">calc. ${cv(r.calc)}</div>`:r.extraU?`<div class="muted">${cv(r.needU)} + ${cv(r.extraU)} rateio</div>`:r.u==null?`<div class="muted">REVISAR</div>`:'';return inp+un+note}
 function render(){if(!source){$('table').querySelector('thead').innerHTML='';$('table').querySelector('tbody').innerHTML='<tr><td class="muted">Importe um PDF da Rotina 227 para ver o pedido.</td></tr>';$('table').querySelector('tfoot').innerHTML='';$('paging').textContent='';$('prev').disabled=$('next').disabled=true;return}let a=filtered();if(tab==='alerts')a=a.filter(isAlert);if(tab==='reject')a=a.filter(r=>r.errors.length);if(tab==='manual')a=a.filter(r=>r.manual!=null||r.manualPrice!=null||r.notes);
   let agg=tab==='sku'||tab==='branch';let items=agg?grouped(a,tab==='sku'?'code':'branch'):a;let s=summarize(a);
-  $('scope').textContent=`${fmt(a.length)} registros no filtro · ${fmt(s.cx)} cx${opts.show!=='cx'?' / '+fmt(s.un)+' un':''} · ${cash(s.total)} · ${s.reject} excluídos${s.reject?' (total parcial)':''}${s.edited?` · ${s.edited} quantidades editadas`:''}`;
+  $('scope').textContent=`${fmt(a.length)} registros no filtro · ${cxFmt(s.cx)} cx${opts.show!=='cx'||opts.rmode!=='cx'?' / '+fmt(s.un)+' un':''} · ${cash(s.total)} · ${s.reject} excluídos${s.reject?' (total parcial)':''}${s.edited?` · ${s.edited} quantidades editadas`:''}`;
   let max=Math.max(0,Math.ceil(items.length/50)-1);page=Math.max(0,Math.min(page,max));
   let h,cells;
-  if(agg){h=tab==='sku'?['Código','Descrição','ABC','Registros','Necessidade cx','Rateio cx','Pedido cx','Investimento','Alertas','Revisar']:['Filial','Descrição','','Registros','Necessidade cx','Rateio cx','Pedido cx','Investimento','Alertas','Revisar'];
-    cells=r=>[esc(r.key),esc(r.desc),esc(r.abc),fmt(r.count),fmt(r.need),fmt(r.extra),fmt(r.cx),cash(r.total),fmt(r.alerts),fmt(r.reject)]}
-  else if(tab==='manual'){h=['Pág.','Código','Descrição','Filial','Emb.','Mês','Disp','Pedido CX (calc.)','Qtd. anotada','Diferença','P.Venda','Preço anotado','Notas'];
-    cells=r=>[r.page,`<b>${esc(r.code)}</b>`,esc(r.desc),esc(branchName(r.branch)),fmt(r.emb),fmt(r.month),fmt(r.stock),cxCell(r),fmt(r.manual),Number.isFinite(r.manual)&&r.cx!=null?fmt(r.manual-r.cx):'—',cash(r.price),cash(r.manualPrice),esc(r.notes||'')]}
-  else{h=['Pág.','Código / EAN','Descrição','ABC','Filial','Emb.','Ant1 / 2 / 3','Mês','Demanda','Disp','Pend.','Dias','Custo un.','Mg-Atual','Margem bruta','Sug. ERP (un)','Pedido CX','Cob. pós (d)','Total R$','Anotado','Últ. entrada','Auditoria'];
+  let inU=opts.rmode!=='cx',uL=inU?'un':'cx',QN=x=>inU?fmt(x.needU):cxFmt(x.need),QE=x=>inU?fmt(x.extraU):cxFmt(x.extra),QT=x=>inU?fmt(x.un):cxFmt(x.cx);
+  if(agg){h=tab==='sku'?['Código','Descrição','ABC','Registros','Necessidade '+uL,'Rateio '+uL,'Pedido '+uL,'Investimento','Alertas','Revisar']:['Filial','Descrição','','Registros','Necessidade '+uL,'Rateio '+uL,'Pedido '+uL,'Investimento','Alertas','Revisar'];
+    cells=r=>[esc(r.key),esc(r.desc),esc(r.abc),fmt(r.count),QN(r),QE(r),QT(r),cash(r.total),fmt(r.alerts),fmt(r.reject)]}
+  else if(tab==='manual'){h=['Pág.','Código','Descrição','Filial','Emb.','Mês','Disp',inU?'Pedido UN (calc.)':'Pedido CX (calc.)','Qtd. anotada','Diferença','P.Venda','Preço anotado','Notas'];
+    cells=r=>[r.page,`<b>${esc(r.code)}</b>`,esc(r.desc),esc(branchName(r.branch)),fmt(r.emb),fmt(r.month),fmt(r.stock),cxCell(r),fmt(r.manual),Number.isFinite(r.manual)&&r.u!=null?fmt(r.manual-(inU?r.u:r.cx)):'—',cash(r.price),cash(r.manualPrice),esc(r.notes||'')]}
+  else{h=['Pág.','Código / EAN','Descrição','ABC','Filial','Emb.','Ant1 / 2 / 3','Mês','Demanda','Disp','Pend.','Dias','Custo un.','Mg-Atual','Margem bruta','Sug. ERP (un)',inU?'Pedido UN':'Pedido CX','Cob. pós (d)','Total R$','Anotado','Últ. entrada','Auditoria'];
     cells=r=>[r.page,`<b>${esc(r.code)}</b><div class="muted">${esc(r.ean)}</div>`,esc(r.desc),esc(r.abc),esc(branchName(r.branch)),fmt(r.emb),[r.ant1,r.ant2,r.ant3].map(fmt).join(' / '),fmt(r.month),r.demand==null?'—':fmt(Math.round(r.demand*100)/100),fmt(r.stock),fmt(r.pending),fmt(r.days),cash(r.unit),fmt(r.margin)+'%',r.bruta==null?'—':fmt(Math.round(r.bruta*100)/100)+'%',fmt(r.suggest),cxCell(r),fmt(r.covAfter),cash(r.total),fmt(r.manual),esc(r.date||'—'),[...r.errors.map(x=>pill(x,true)),...r.flags.map(x=>pill(x,RED.has(x)))].join(' ')||pill('OK')]}
   const numCols=new Set(agg?[3,4,5,6,7,8,9]:tab==='manual'?[4,5,6,7,8,9,10,11]:[5,7,8,9,10,11,12,13,14,15,16,17,18,19]);
   $('table').querySelector('thead').innerHTML='<tr>'+h.map((x,i)=>`<th class="${numCols.has(i)?'num':''}">${esc(x)}</th>`).join('')+'</tr>';
   let show=items.slice(page*50,page*50+50);
   $('table').querySelector('tbody').innerHTML=show.map(r=>{return `<tr>`+cells(r).map((v,i)=>`<td class="${numCols.has(i)?'num':''}">${v}</td>`).join('')+'</tr>'}).join('')||`<tr><td colspan="${h.length}">Nenhum registro encontrado.</td></tr>`;
-  $('table').querySelector('tfoot').innerHTML=agg&&items.length?`<tr><td colspan="3"><b>Total geral</b></td><td class="num">${fmt(s.count)}</td><td class="num">${fmt(s.need)}</td><td class="num">${fmt(s.extra)}</td><td class="num"><b>${fmt(s.cx)}</b></td><td class="num"><b>${cash(s.total)}</b></td><td class="num">${fmt(s.alerts)}</td><td class="num">${fmt(s.reject)}</td></tr>`:'';
+  $('table').querySelector('tfoot').innerHTML=agg&&items.length?`<tr><td colspan="3"><b>Total geral</b></td><td class="num">${fmt(s.count)}</td><td class="num">${QN(s)}</td><td class="num">${QE(s)}</td><td class="num"><b>${QT(s)}</b></td><td class="num"><b>${cash(s.total)}</b></td><td class="num">${fmt(s.alerts)}</td><td class="num">${fmt(s.reject)}</td></tr>`:'';
   if(focusNext!=null){let n=document.querySelector(`#table input.qty[data-i="${focusNext}"]`);if(n){n.focus();n.select()}focusNext=null}
   $('clearEdits').hidden=!edits.size;$('clearEdits').textContent=`Descartar edições (${edits.size})`;
   $('paging').textContent=`${items.length?page*50+1:0}–${Math.min((page+1)*50,items.length)} de ${fmt(items.length)}`;$('prev').disabled=page===0;$('next').disabled=page>=max}
 function dl(data,name,type){let u=URL.createObjectURL(new Blob([data],{type}));let a=document.createElement('a');a.href=u;a.download=name;a.click();setTimeout(()=>URL.revokeObjectURL(u),1000)}
-function records(a){return a.map(r=>({Pagina:r.page,Codigo:r.code,EAN:r.ean,Descricao:r.desc,CurvaABC:r.abc,Filial:branchName(r.branch),Embalagem:r.emb,Atual:r.atual,Ant1:r.ant1,Ant2:r.ant2,Ant3:r.ant3,Mes:r.month,Dia:r.daily,BaseDemanda:opts.base,DemandaMes:r.demand==null?null:Math.round(r.demand*100)/100,Disponivel:r.stock,Pendente:r.pending,FatCD:r.fatcd,PedCD:r.pedcd,EstoqueCD_CX:r.cdcx,Dias:r.days,CustoCaixa:r.box,CustoUnitario:r.unit,Preco:r.price,MgAtual_Markup:r.margin,MgWinthor:r.mgw,MargemBruta:r.bruta==null?null:Math.round(r.bruta*100)/100,SugestaoERP_un:r.suggest,NecessidadeCaixas:r.need,RateioPedMinimo:r.extra,PedidoCalculado:r.calc,PedidoCaixas:r.cx,PedidoUnidades:r.cx!=null&&r.emb>0?r.cx*r.emb:null,PedidoTexto:qtyText(r,r.cx,opts.show),QtdEditada:r.edited?'SIM':'',CoberturaPosPedido_dias:r.covAfter,Investimento:r.total,UltEntrada:r.date,QtdEntrada:r.qty,QtdAnotadaPDF:Number.isFinite(r.manual)?r.manual:null,PrecoAnotadoPDF:r.manualPrice,NotasPDF:r.notes||'',Alertas:r.flags.join(' | '),Revisao:r.errors.join(' | '),Status:r.edited?'EDITADO':r.errors.length?'REVISAR':opts.confirmed?'CALCULADO':'SIMULACAO'}))}
+function records(a){return a.map(r=>({Pagina:r.page,Codigo:r.code,EAN:r.ean,Descricao:r.desc,CurvaABC:r.abc,Filial:branchName(r.branch),Embalagem:r.emb,Atual:r.atual,Ant1:r.ant1,Ant2:r.ant2,Ant3:r.ant3,Mes:r.month,Dia:r.daily,BaseDemanda:opts.base,DemandaMes:r.demand==null?null:Math.round(r.demand*100)/100,Disponivel:r.stock,Pendente:r.pending,FatCD:r.fatcd,PedCD:r.pedcd,EstoqueCD_CX:r.cdcx,Dias:r.days,CustoCaixa:r.box,CustoUnitario:r.unit,Preco:r.price,MgAtual_Markup:r.margin,MgWinthor:r.mgw,MargemBruta:r.bruta==null?null:Math.round(r.bruta*100)/100,SugestaoERP_un:r.suggest,NecessidadeCaixas:r.need,RateioPedMinimo:r.extra,PedidoCalculadoUn:r.calc,PedidoCaixas:r.cx==null?null:Math.round(r.cx*100)/100,PedidoUnidades:r.u,Arredondamento:opts.rmode,PedidoTexto:qtyText(r,r.cx,opts.show),QtdEditada:r.edited?'SIM':'',CoberturaPosPedido_dias:r.covAfter,Investimento:r.total,UltEntrada:r.date,QtdEntrada:r.qty,QtdAnotadaPDF:Number.isFinite(r.manual)?r.manual:null,PrecoAnotadoPDF:r.manualPrice,NotasPDF:r.notes||'',Alertas:r.flags.join(' | '),Revisao:r.errors.join(' | '),Status:r.edited?'EDITADO':r.errors.length?'REVISAR':opts.confirmed?'CALCULADO':'SIMULACAO'}))}
 function groupedRecords(a,key){let g=grouped(a,key).map(x=>({[key==='code'?'Codigo':'Filial']:key==='code'?x.key:x.desc,...(key==='code'?{Descricao:x.desc,CurvaABC:x.abc}:{}),Registros:x.count,NecessidadeCx:x.need,RateioCx:x.extra,PedidoCx:x.cx,PedidoUn:x.un,Investimento:x.total,Alertas:x.alerts,Revisar:x.reject}));
   let s=summarize(a);g.push({[key==='code'?'Codigo':'Filial']:'TOTAL GERAL',Registros:s.count,NecessidadeCx:s.need,RateioCx:s.extra,PedidoCx:s.cx,PedidoUn:s.un,Investimento:s.total,Alertas:s.alerts,Revisar:s.reject});return g}
 function bySkuBranch(){let out=[];for(let g of grouped(rows,'code')){let v=rows.filter(r=>r.code===g.key).sort((a,b)=>a.branch-b.branch);for(let r of v)out.push({Codigo:r.code,Descricao:r.desc,Filial:branchName(r.branch),PedidoCx:r.cx,Investimento:r.total,Alertas:r.flags.join(' | ')});out.push({Codigo:g.key,Descricao:'SUBTOTAL '+g.desc,PedidoCx:g.cx,Investimento:g.total})}return out}
@@ -265,11 +274,11 @@ async function pdf(){await loadScript('https://cdn.jsdelivr.net/npm/pdf-lib@1.17
     tf.setFontSize(fs);if(label)n++}
   status('Gerando PDF anotado: aplicando aparência dos campos...',88);await tick();d.setKeywords(['w227show='+opts.show]);form.updateFieldAppearances(font);status('Gerando PDF anotado: salvando arquivo...',92);await tick();
   let f=pages[0],fw=f.getWidth(),fh=f.getHeight();
-  let head=pdfSafe(`ANALISE V4 | ${fmt(s.cx)} CX${opts.show!=='cx'?' / '+fmt(s.un)+' UN':''} | ${cash(s.total)}${s.reject?' (parcial)':''} | Cobertura ${opts.cover}d (${opts.base}) | Bloqueio: ${source.blocked==='S'?'BLOQUEADO (S)':source.blocked} | ${opts.confirmed?'Unidades confirmadas':'SIMULACAO'}`);
+  let head=pdfSafe(`ANALISE V4 | ${cxFmt(s.cx)} CX${opts.show!=='cx'?' / '+fmt(s.un)+' UN':''} | ${cash(s.total)}${s.reject?' (parcial)':''} | Cobertura ${opts.cover}d (${opts.base}) | Bloqueio: ${source.blocked==='S'?'BLOQUEADO (S)':source.blocked} | ${opts.confirmed?'Unidades confirmadas':'SIMULACAO'}`);
   f.drawRectangle({x:fw*18/842,y:fh-fh*17/595.5,width:fw*690/842,height:fh*11/595.5,color:rgb(.92,.95,.99)});
   f.drawText(head,{x:fw*22/842,y:fh-fh*14/595.5,size:7,font,color:rgb(.06,.16,.28)});
   let p=d.addPage([842,595.5]);p.drawText('WINTHOR 227 | RESUMO DA ANALISE',{x:40,y:545,font,size:20,color:rgb(.06,.16,.28)});
-  let lines=[source.supplier,`Bloqueio: ${source.blocked==='S'?'BLOQUEADO (S) - nao implantar sem desbloqueio':source.blocked} | Unidades confirmadas: ${opts.confirmed?'SIM':'NAO'}`,`Cobertura: ${opts.cover} dias | Base: ${opts.base} | Mg-Atual minima: ${opts.margin}% | Custo defasado: ${opts.age} dias`,`Registros: ${s.count} | Validos: ${s.count-s.reject} | Excluidos: ${s.reject} | Alertas: ${s.alerts}`,`Total${s.reject?' parcial':''}: ${fmt(s.cx)} caixas = ${fmt(s.un)} unidades (${fmt(s.need)} necessidade + ${fmt(s.extra)} rateio) | ${cash(s.total)}`,`Pedido minimo: ${opts.minVal||opts.minCx?(minRes.reached?'atingido':'NAO atingido - faltam '+fmt(minRes.short.cx)+' cx / '+cash(minRes.short.val)):'nao informado'}`,`Giro: ${opts.giro} | Estoque: ${opts.stock} | Pendente: ${opts.pending} | Evidencia de unidade: ${evidence.verdict}`,opts.confirmed&&source.blocked==='N'&&!s.reject?'Validacao comercial e aprovacao do comprador necessarias.':'Somente simulacao. Nao implantar automaticamente.'];
+  let lines=[source.supplier,`Bloqueio: ${source.blocked==='S'?'BLOQUEADO (S) - nao implantar sem desbloqueio':source.blocked} | Unidades confirmadas: ${opts.confirmed?'SIM':'NAO'}`,`Cobertura: ${opts.cover} dias | Base: ${opts.base} | Mg-Atual minima: ${opts.margin}% | Custo defasado: ${opts.age} dias`,`Registros: ${s.count} | Validos: ${s.count-s.reject} | Excluidos: ${s.reject} | Alertas: ${s.alerts}`,`Total${s.reject?' parcial':''}: ${cxFmt(s.cx)} caixas = ${fmt(s.un)} unidades (${opts.rmode==='cx'?'caixa fechada':opts.rmode==='un'?'unidade exata':'multiplo de 10 un'}) (${fmt(s.need)} necessidade + ${fmt(s.extra)} rateio) | ${cash(s.total)}`,`Pedido minimo: ${opts.minVal||opts.minCx?(minRes.reached?'atingido':'NAO atingido - faltam '+fmt(minRes.short.cx)+' cx / '+cash(minRes.short.val)):'nao informado'}`,`Giro: ${opts.giro} | Estoque: ${opts.stock} | Pendente: ${opts.pending} | Evidencia de unidade: ${evidence.verdict}`,opts.confirmed&&source.blocked==='N'&&!s.reject?'Validacao comercial e aprovacao do comprador necessarias.':'Somente simulacao. Nao implantar automaticamente.'];
   lines.forEach((l,i)=>p.drawText(pdfSafe(l),{x:40,y:505-i*22,font,size:11}));
   let y=505-lines.length*22-14;p.drawText('Total por filial',{x:40,y,font,size:12,color:rgb(.06,.16,.28)});y-=18;
   for(let g of grouped(rows,'branch')){p.drawText(pdfSafe(`${g.desc}`),{x:40,y,font,size:9.5});p.drawText(pdfSafe(`${fmt(g.cx)} cx`),{x:240,y,font,size:9.5});p.drawText(pdfSafe(cash(g.total)),{x:320,y,font,size:9.5});p.drawText(pdfSafe(`${g.alerts} alertas | ${g.reject} revisar`),{x:440,y,font,size:9.5});y-=14}
@@ -300,7 +309,7 @@ async function importFile(f){status('Verificando arquivo...',5);let raw=new Uint
   let fromPdf=0;
   if(fields.size){for(let r of rows){let v=fields.get(rkey(r));if(v==null)continue;v=v.trim();let q;
       if(v==='')q=0;else{let n=v.replace(/\./g,'').replace(/\s+/g,' '),mc=/(\d+)(?:\s*\+\s*(\d+))?\s*(?:cx|caixas?)\b/i.exec(n),mu=/(\d+)\s*(?:un|und|unid(?:ades?)?)\b/i.exec(n),mp=/^(\d+)(?:\s*\+\s*(\d+))?$/.exec(n);
-        if(mc)q=Number(mc[1])+Number(mc[2]||0);else if(mu)q=r.emb>0?Math.ceil(Number(mu[1])/r.emb):null;else if(mp)q=pdfShow==='un'?(r.emb>0?Math.ceil(Number(mp[1])/r.emb):null):Number(mp[1])+Number(mp[2]||0);else continue;
+        if(mu)q=Number(mu[1]);else if(mc)q=r.emb>0?(Number(mc[1])+Number(mc[2]||0))*r.emb:null;else if(mp)q=pdfShow==='un'?Number(mp[1])+Number(mp[2]||0):r.emb>0?(Number(mp[1])+Number(mp[2]||0))*r.emb:null;else continue;
         if(q==null)continue}
       if(r.calc!=null&&q===r.calc)edits.delete(rkey(r));else{edits.set(rkey(r),q);fromPdf++}}
     saveEdits();recalc(true)}
@@ -315,7 +324,9 @@ $('table').addEventListener('keydown',e=>{let t=e.target;if(!t.classList?.contai
 $('clearEdits').onclick=()=>{if(!edits.size)return;if(confirm(`Descartar ${edits.size} quantidades editadas e voltar ao cálculo?`)){edits.clear();saveEdits();recalc(true)}};
 try{let v=localStorage.getItem('w227show');if(v)$('show').value=v}catch(e){}
 $('show').addEventListener('change',()=>{try{localStorage.setItem('w227show',$('show').value)}catch(e){}});
-for(let id of ['cover','margin','age','base','minVal','minCx','giro','stock','pending','show','confirmed'])$(id).addEventListener('change',()=>{if(['giro','stock','pending'].includes(id))$('confirmed').checked=false;recalc()});
+try{let v=localStorage.getItem('w227rmode');if(v)$('rmode').value=v}catch(e){}
+$('rmode').addEventListener('change',()=>{try{localStorage.setItem('w227rmode',$('rmode').value)}catch(e){}if($('rmode').value!=='cx'&&$('show').value==='cx'){$('show').value='un';try{localStorage.setItem('w227show','un')}catch(e){}}});
+for(let id of ['cover','margin','age','base','minVal','minCx','giro','stock','pending','rmode','show','confirmed'])$(id).addEventListener('change',()=>{if(['giro','stock','pending'].includes(id))$('confirmed').checked=false;recalc()});
 for(let id of ['search','branch','filter'])$(id).addEventListener(id==='search'?'input':'change',()=>{page=0;render()});
 $('tabs').onclick=e=>{let b=e.target.closest('button[data-tab]');if(!b)return;tab=b.dataset.tab;page=0;document.querySelectorAll('#tabs button').forEach(x=>x.classList.toggle('active',x===b));render()};
 $('prev').onclick=()=>{page--;render()};$('next').onclick=()=>{page++;render()};$('csv').onclick=csv;$('excel').onclick=()=>task(excel);$('pdf').onclick=()=>task(pdf);
