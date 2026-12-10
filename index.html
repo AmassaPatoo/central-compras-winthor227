@@ -84,7 +84,7 @@ th{position:sticky;top:0;z-index:2;background:var(--bg);font-size:10.5px;text-tr
 td.num,th.num{text-align:right;font-variant-numeric:tabular-nums}tbody tr:hover td{background:var(--bg)}
 tfoot td{position:sticky;bottom:0;background:var(--brand2);font-weight:700;border-top:1px solid var(--line2)}
 .muted{color:var(--faint);font-size:10.5px}.good{color:var(--ok)}
-.qty{width:78px;height:28px;padding:0 6px;text-align:right;font-weight:700;border:1px solid var(--line2);border-radius:7px;background:var(--panel)}
+.mgcrit{background:#dcebff;color:#0f3a75;border-radius:4px;padding:1px 5px}.dark .mgcrit{background:#1d3558;color:#cfe1ff}.qty{width:78px;height:28px;padding:0 6px;text-align:right;font-weight:700;border:1px solid var(--line2);border-radius:7px;background:var(--panel)}
 .qty:focus{outline:2px solid var(--brand);outline-offset:0}.qty.edited{background:var(--warnbg);border-color:#d99a3c;color:var(--warn)}
 .pager{display:flex;justify-content:space-between;align-items:center;padding:10px 16px 0}.pager .btns{display:flex;gap:6px}
 /* barra fixa */
@@ -99,7 +99,7 @@ tfoot td{position:sticky;bottom:0;background:var(--brand2);font-weight:700;borde
 </style></head><body>
 <header class="top">
   <div class="logo"><svg class="i" viewBox="0 0 24 24"><path d="M4 19V10l4-3v12M10 19V5l4 3v11M16 19v-7l4-3v10"/></svg></div>
-  <div class="brand"><b>Central de Compras</b><small>WinThor · Rotina 227 · Motor analítico V5.0</small></div>
+  <div class="brand"><b>Central de Compras</b><small>WinThor · Rotina 227 · Motor analítico V5.1</small></div>
   <div class="crumb"><span>Fornecedor</span><b id="supplier">Nenhum relatório carregado</b></div>
   <span class="sp"></span>
   <span class="chip hide-s" id="chipUnits"><span class="dot"></span>Unidades a confirmar</span>
@@ -368,7 +368,7 @@ function render(){if(!source){$('table').querySelector('thead').innerHTML='';$('
   else if(tab==='manual'){h=['Pág.','Código','Descrição','Filial','Emb.','Mês','Disp',inU?'Pedido UN (calc.)':'Pedido CX (calc.)','Qtd. anotada','Diferença','P.Venda','Preço anotado','Notas'];
     cells=r=>[r.page,`<b>${esc(r.code)}</b>`,esc(r.desc),esc(branchName(r.branch)),fmt(r.emb),fmt(r.month),fmt(r.stock),cxCell(r),fmt(r.manual),Number.isFinite(r.manual)&&r.u!=null?fmt(r.manual-(inU?r.u:r.cx)):'—',cash(r.price),cash(r.manualPrice),esc(r.notes||'')]}
   else{h=['Pág.','Código / EAN','Descrição','ABC','Filial','Emb.','Ant1 / 2 / 3','Mês','Demanda','Disp','Pend.','Dias','Custo un.','Mg-Atual','Margem bruta','Sug. ERP (un)',inU?'Pedido UN':'Pedido CX','Cob. pós (d)','Total R$','Anotado','Últ. entrada','Auditoria'];
-    cells=r=>[r.page,`<b>${esc(r.code)}</b><div class="muted">${esc(r.ean)}</div>`,esc(r.desc),esc(r.abc),esc(branchName(r.branch)),fmt(r.emb),[r.ant1,r.ant2,r.ant3].map(fmt).join(' / '),fmt(r.month),r.demand==null?'—':fmt(Math.round(r.demand*100)/100),fmt(r.stock),fmt(r.pending),fmt(r.days),cash(r.unit),fmt(r.margin)+'%',r.bruta==null?'—':fmt(Math.round(r.bruta*100)/100)+'%',fmt(r.suggest),cxCell(r),fmt(r.covAfter),cash(r.total),fmt(r.manual),esc(r.date||'—'),[...r.errors.map(x=>pill(x,true)),...r.flags.map(x=>pill(x,RED.has(x)))].join(' ')||pill('OK')]}
+    cells=r=>[r.page,`<b>${esc(r.code)}</b><div class="muted">${esc(r.ean)}</div>`,esc(r.desc),esc(r.abc),esc(branchName(r.branch)),fmt(r.emb),[r.ant1,r.ant2,r.ant3].map(fmt).join(' / '),fmt(r.month),r.demand==null?'—':fmt(Math.round(r.demand*100)/100),fmt(r.stock),fmt(r.pending),fmt(r.days),cash(r.unit),r.flags.includes('Margem crítica')?`<span class="mgcrit" title="Abaixo da Mg mínima (${opts.margin}%)">${fmt(r.margin)}%</span>`:fmt(r.margin)+'%',r.bruta==null?'—':fmt(Math.round(r.bruta*100)/100)+'%',fmt(r.suggest),cxCell(r),fmt(r.covAfter),cash(r.total),fmt(r.manual),esc(r.date||'—'),[...r.errors.map(x=>pill(x,true)),...r.flags.map(x=>pill(x,RED.has(x)))].join(' ')||pill('OK')]}
   const numCols=new Set(agg?[3,4,5,6,7,8,9]:tab==='manual'?[4,5,6,7,8,9,10,11]:[5,7,8,9,10,11,12,13,14,15,16,17,18,19]);
   $('table').querySelector('thead').innerHTML='<tr>'+h.map((x,i)=>`<th class="${numCols.has(i)?'num':''}">${esc(x)}</th>`).join('')+'</tr>';
   let show=items.slice(page*50,page*50+50);
@@ -401,6 +401,7 @@ async function pdf(){await loadScript('https://cdn.jsdelivr.net/npm/pdf-lib@1.17
   for(let r of rows){if(++ri%120===0){status(`Gerando PDF anotado: ${ri} de ${rows.length} linhas...`,ri/rows.length*85);await tick()}
     let p=pages[r.page-1];if(!p)continue;let w=p.getWidth(),h=p.getHeight(),X=v=>w*v/842,Y=v=>h*(1-v/595.5);
     let dx=r.dx||0;
+    if(r.flags.includes('Margem crítica'))p.drawRectangle({x:X(652+dx),y:Y(r.y+8.8),width:X(33),height:h*10/595.5,color:rgb(.80,.90,1),blendMode:PDFLib.BlendMode.Multiply}); // Mg-Atual < Mg mínima: fundo azul claro só na célula
     // campo editável na coluna Ped CD (linha principal, acima de "CD CX >"): vermelho, fonte 11; vazio quando sugestão = 0
     let label=qtyText(r,r.cx,opts.show);
     let fs=11,maxW=X(40);if(label){let tw=font.widthOfTextAtSize(label,fs);if(tw>maxW-2)fs=fs*(maxW-2)/tw}
